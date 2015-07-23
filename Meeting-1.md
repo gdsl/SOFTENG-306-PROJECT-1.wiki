@@ -2,10 +2,14 @@
 
 ## Purpose
 
--greeting get to learn each others name
+* greeting get to learn each others name
 
 
+## Decisions Made
 
--decide weekly meeting time: Monday 11am-12pm
+* decide weekly meeting time: Monday 11am-12pm
 
--leader Wesley and Elliot
+* leader Wesley and Elliot
+
+
+## Assigned Tasks
