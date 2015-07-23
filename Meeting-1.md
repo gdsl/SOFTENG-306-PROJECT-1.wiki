@@ -1,6 +1,6 @@
 # Meeting 1 - 22/07/15
 
-## Purpose
+### Purpose
 
 * greetings/learn each other's names
 
