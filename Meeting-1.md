@@ -7,14 +7,14 @@
 * plan for the next week
 
 
-## Decisions Made
+### Decisions Made
 
 * weekly meeting time: Monday 11am-12pm
 
 * leaders: Wesley and Elliot
 
 
-## Assigned Tasks
+### Assigned Tasks
 
 * setup ROS on home PCs/laptops
 
