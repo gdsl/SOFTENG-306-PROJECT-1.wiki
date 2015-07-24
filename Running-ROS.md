@@ -9,11 +9,13 @@ To check if it's correctly set up, use the command:
 echo $ROS_PACKAGE_PATH  
 Your se306_example folder should be on the package path.  
 If it does not include your workspace directory do:  
-export ROS_PACKAGE_PATH=$ROS_PACKAGE_PATH:<full_path_to_your_workspace>   
-add the above line to ~/.bashrc if the package path keeps getting reset  
+export ROS_PACKAGE_PATH=$ROS_PACKAGE_PATH:[full_path_to_your_workspace]   
+can add the above line to ~/.bashrc if the package path keeps getting reset  
+
 -------
 running
 -------
+
 -roscreate-pkg need to be run at right dir eg roscd  
 -roscore -can be run anywhere?   
 -rosrun also need to be at right dir eg roscd (for stage)  
@@ -25,7 +27,7 @@ rosbuild_add_executable(R1 src/R1.cpp)
 
 rosmake need to be run from se306example  
 -If the rosmake (which should be done in the package directory) doesn't work, check the environment variable $ROS_PACKAGE_PATH. If it does not include your workspace directory do:  
-export ROS_PACKAGE_PATH=$ROS_PACKAGE_PATH:<full_path_to_your_workspace>   
+export ROS_PACKAGE_PATH=$ROS_PACKAGE_PATH:[full_path_to_your_workspace]   
 add the above line to ~/.bashrc if the package path keeps getting reset  
 -use following if dependency problem  
 rosdep update   
