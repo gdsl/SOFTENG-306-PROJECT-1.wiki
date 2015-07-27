@@ -4,7 +4,7 @@ Hi guys this will be our github for SOFTENG 306 Project 1
   
 Meeting Monday 11am-12pm  
   
-Members
+Members  
 **Name: Wesley Yep (leader)**  
 UPI: wyep266  
 Github ID: WesleyYep  
