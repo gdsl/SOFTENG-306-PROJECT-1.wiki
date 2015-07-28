@@ -20,3 +20,4 @@
      1. requirements - what does our system need to accomplish
      2. tasks - break down large tasks into smaller, more manageable ones
      3. think of ideas for our 'innovative feature'
+* keep learning ROS and C++   :)
