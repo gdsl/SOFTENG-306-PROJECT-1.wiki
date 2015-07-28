@@ -2,7 +2,7 @@ Welcome to the SOFTENG-306-PROJECT-1 wiki!
 
 Hi guys this will be our github for SOFTENG 306 Project 1  
   
-Meeting Monday 11am-12pm  
+Meeting Thursday 30th @ 1-2pm  
   
 Members  
 **Name: Wesley Yep (leader)**  
