@@ -8,7 +8,7 @@ Members
 **Name: Wesley Yep (leader)**  
 UPI: wyep266  
 Github ID: WesleyYep  
-Testing manager (Organising the development of unit tests and manages acceptance testing  - Note: everyone will be involved in testing)  
+_Testing manager_ (Organising the development of unit tests and manages acceptance testing  - Note: everyone will be involved in testing)  
   
 **Name: Elliot Whiley (leader)**  
 UPI: ewhi352  
