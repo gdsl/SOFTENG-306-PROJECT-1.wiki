@@ -2,7 +2,8 @@
 
 ### Purpose
 
-* 
+* sort out presentation for next tuesday
+* discuss progress
 
 
 ### Decisions Made
