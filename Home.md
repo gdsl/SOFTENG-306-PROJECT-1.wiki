@@ -1,10 +1,11 @@
+# Test Drive
 Welcome to the SOFTENG-306-PROJECT-1 wiki!
 
 Hi guys this will be our github for SOFTENG 306 Project 1  
   
 Meeting Thursday 30th @ 1-2pm  
   
-Members  
+## Members  
 **Name: Wesley Yep (leader)**  
 UPI: wyep266  
 Github ID: WesleyYep  
@@ -40,7 +41,7 @@ UPI: hjoo488
 Github ID: GetOffMyYard  
 _User manual & Presentation Manager_ (Responsible for the user manual and for group presentations) 
   
-**Name: Lennon Chan**  
+**Name: Lennon Chen**  
 UPI: jche671  
 Github ID: lyuraurora  
 _Integration manager_ (Manages integration of code so that everything works with each other)  
