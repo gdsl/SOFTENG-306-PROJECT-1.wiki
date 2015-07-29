@@ -1,7 +1,10 @@
+We decided to use Catkin rather than Rosbuild  
+These notes are taken from Cecil - TA notes for ROS  
+  
 ---------------
 Setup Workspace
 ---------------
-We decided to use Catkin rather than Rosbuild  
+
 *source /opt/ros/indigo/setup.bash  
 *mkdir -p rosws/src  
 *cd rosws/src  
@@ -31,11 +34,10 @@ target_link_libraries(test_robot ${catkin_LIBRARIES})
 add_dependencies(test_robot test_robot_generate_messages_cpp)  
 ```  
   
-catkin_make needs to be run from ~/rosws
+catkin_make needs to be run from ~/rosws  
 -If the catkin_make  doesn't work, check the environment variable **$ROS_PACKAGE_PATH**. If it does not include your workspace directory do:  
 `export ROS_PACKAGE_PATH=$ROS_PACKAGE_PATH:[full_path_to_your_workspace]`   
 add the above line to ~/.bashrc if the package path keeps getting reset  
 -use following if dependency problem  
 `rosdep update`  
   
-See example on Cecil of TA notes for ROS
