@@ -29,7 +29,7 @@ Create ROS Package
 *gedit CmakeLists.txt (what is used for the build, what is built and how it is installed)  
 NOTE these are added to se306example/CMakeList.txt  (At bottom of file)  
 ```
-add_executable(test_robot src/mypub.cpp)
+add_executable(test_robot src/test_robot.cpp)
 target_link_libraries(test_robot ${catkin_LIBRARIES})
 add_dependencies(test_robot test_robot_generate_messages_cpp)  
 ```  
