@@ -33,7 +33,9 @@ Add git repo from github
 -------  
  
 *git init (in se306project folder)
+
 *git remote add origin https://github.com/gdsl/SOFTENG-306-PROJECT-1
+
 *git pull origin master
 
 NOTE these are added to se306project/CMakeList.txt  (At bottom of file)  
