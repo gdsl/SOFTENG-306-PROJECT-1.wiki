@@ -10,9 +10,12 @@
 
 ### Decisions Made
 
-* 
+* push to 'Nightly' branch, with ~weekly merge with Master branch
 
 
 ### Assigned Tasks
 
-* 
+* WBS / Gantt Chart - Elliot
+* PowerPoint slides for presentation next tuesday - Paul
+* try get workspace from Git running on your own computer
+* keep learning ROS and C++
