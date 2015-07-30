@@ -2,7 +2,7 @@
 
 ### Purpose
 
-* 
+* go over PowerPoint slides (who says what etc.)
 
 
 ### Decisions Made
