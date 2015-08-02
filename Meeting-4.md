@@ -4,6 +4,7 @@
 
 * go over PowerPoint slides (who says what etc.)
 * assign members to low-level tasks
+* Gantt/WBS feedback
 
 
 ### Decisions Made
