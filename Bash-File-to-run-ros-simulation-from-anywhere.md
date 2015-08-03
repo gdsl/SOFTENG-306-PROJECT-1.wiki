@@ -26,4 +26,4 @@ runrosrobot.sh
 cd ~/Desktop/git_test/rosws
 source devel/setup.bash
 cd src
-rosrun orchard_simulator test_robot
+rosrun se306project test_robot
