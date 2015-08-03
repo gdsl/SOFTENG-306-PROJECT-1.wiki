@@ -9,7 +9,7 @@ Trello: https://trello.com/306project1
 
 Google Docs: https://docs.google.com/document/d/1_LH6ZUf-FZh9xQOnsdHkiLf7V4lB_gv3Syf1Qwv78tc/edit
   
-Next meeting: Monday 3rd @ 11am-12pm 
+Next meeting: Tuesday 4th @ 12:30pm - 1:00pm 
   
 ## Members  
 **Name: Wesley Yep (leader)**  
