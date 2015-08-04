@@ -22,7 +22,7 @@ Role: _Code Manager_ - Ensures our code looks tidy, adheres to coding standards 
 **John Law**  
 Github ID: [Wal8800](http://github.com/Wal8800)   
 UPI: klaw428  
-UoA ID:   
+UoA ID: 8420173  
 Role: _Requirements & Innovation Manager_ - Ensures our project fulfills the requirements and manages innovation within the project
   
 **Chang kon Han**  
