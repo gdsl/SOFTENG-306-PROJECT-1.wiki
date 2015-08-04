@@ -3,7 +3,7 @@
 * [[Admin]]
    * [[Group Details|Admin#wiki-Group-Details]]
    * [[Meeting Minutes|Admin#wiki-Meeting-Minutes]]
-   * [[Task Timesheet]]
+   * [[Hours Log]]
 * [[Project Plan]]
 * Meeting
  * [Meeting 1](https://github.com/gdsl/SOFTENG-306-PROJECT-1/wiki/Meeting-1)
