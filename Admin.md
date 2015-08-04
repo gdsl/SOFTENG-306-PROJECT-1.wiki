@@ -5,49 +5,49 @@
 Github ID: [WesleyYep](http://github.com/WesleyYep)  
 UPI: wyep266  
 UoA ID: 5870267  
-Role: _Testing manager_ - Organising the development of unit tests and manages acceptance testing (NOTE - everyone will be involved in testing)
+Role: _Testing Manager_ - Organise the development and management of unit tests and acceptance testing (NOTE - everyone will be involved in testing)  
   
 **Elliot Whiley (co-leader)**  
 Github ID: [ElliotWhiley](http://github.com/ElliotWhiley)   
 UPI: ewhi352  
 UoA ID: 8369101  
-Role: _Wiki manager_ - Manages wiki
+Role: _Wiki Manager_ - Manages quality, formatting and uploading of GitHub wiki documents  
   
 **Yeu-Shin (Guyver) Fu**  
 Github ID: [gdsl](http://github.com/gdsl)   
 UPI: yfu959  
 UoA ID:   
-Role: _Code manager_ - Makes sure the code looks tidy and adheres to coding standards and patterns  
+Role: _Code Manager_ - Ensures our code looks tidy, adheres to coding standards and patterns and follows a cohesive style  
   
 **John Law**  
 Github ID: [Wal8800](http://github.com/Wal8800)   
 UPI: klaw428  
 UoA ID:   
-Role: _Requirements & innovation manager_ - Ensures project is following the requirements and should be the person you talk to if you have ideas for innovation   
+Role: _Requirements & Innovation Manager_ - Ensures our project fulfills the requirements and manages innovation within the project
   
 **Chang kon Han**  
 Github ID: [changkon](http://github.com/changkon)   
 UPI: chan743  
 UoA ID:   
-Role: _Interface manager_ - Manages the UI design and the interface design, ie. how the user will run the simulation  
+Role: _Interface Manager_ - Manages the development of the user interface to display system status   
   
 **Nikhil Prasad**  
 Github ID: [nikhilprasad1](http://github.com/nikhilprasad1)   
 UPI: npra508  
 UoA ID: 6718005  
-Role: _Project/Plan manager_ - Manages the Microsoft Project document and continually updates the project plan from the trello board  
+Role: _Project/Plan Manager_ - Manage the Microsoft Project document and continually update the project plan from our progress on Trello   
   
 **Paul Joo**  
 Github ID: [GetOffMyYard](http://github.com/GetOffMyYard)   
 UPI: hjoo488  
 UoA ID:   
-Role: _User manual & Presentation Manager_ - Responsible for the user manual and for group presentations 
+Role: _User Manual & Presentation Manager_ - Responsible for ensuring the user manual stays up to date, and creating presentations for weekly updates and alpha/final demo   
   
 **Lennon Chen**  
 Github ID: [lyuraurora](http://github.com/lyuraurora)   
 UPI: jche671  
 UoA ID:   
-Role: _Integration manager_ - Manages integration of code so that everything works with each other
+Role: _Integration Manager_ - Manages the integration of code so that all sections of the project fit together and work well   
 
 
 
