@@ -1,6 +1,5 @@
 * [[Home]]
 * [[Admin]]
-* [[Members]]
 * [[Project Plan]]
 * [[Running ROS]]
 * Meeting
