@@ -1,5 +1,5 @@
 * [Home](https://github.com/gdsl/SOFTENG-306-PROJECT-1/wiki#Test-drive)
-* [Admin](https://github.com/gdsl/SOFTENG-306-PROJECT-1/wiki/Admin)
+* [[Admin]]
 * [Members](https://github.com/gdsl/SOFTENG-306-PROJECT-1/wiki/members)
 * [Project Plan](https://github.com/gdsl/SOFTENG-306-PROJECT-1/wiki/Project-Plan)  
 * [Running ROS](https://github.com/gdsl/SOFTENG-306-PROJECT-1/wiki/Running-ROS)  
@@ -10,5 +10,12 @@
  * [Meeting 4](https://github.com/gdsl/SOFTENG-306-PROJECT-1/wiki/Meeting-4)
  * [Meeting 5](https://github.com/gdsl/SOFTENG-306-PROJECT-1/wiki/Meeting-5)
  * [Meeting 6](https://github.com/gdsl/SOFTENG-306-PROJECT-1/wiki/Meeting-6)
+
+
+* [Admin](https://github.com/gdsl/SOFTENG-306-PROJECT-1/wiki/Admin)
+- [[Administration]]
+  - [[Group Details|Administration#wiki-Group-Details]]
+  - [[Meeting Minutes|Administration#wiki-Meeting-Minutes]]
+  - [[Task Timesheet]]
 
 
