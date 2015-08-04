@@ -4,4 +4,4 @@ WBS:
 
 Risks/Stakeholders: 
 
-*** text to explain - don' make assumptions
+*** text to explain - don't make assumptions
