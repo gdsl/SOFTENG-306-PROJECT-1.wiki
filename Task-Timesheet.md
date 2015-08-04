@@ -2,16 +2,12 @@ This page contains a breakdown of tasks and the time spent by each member of the
 
 ### Wesley Yep
 
-| Date     | Task                            | Time Spent (hrs) |
-|----------|---------------------------------|-----------------:|
-| 28/07/15 |  |  |
+
 
 
 ### Elliot Whiley
 
 | Date     | Task                            | Time Spent (hrs) |
-|----------|---------------------------------|-----------------:|
-| 28/07/15 |  |  || Date     | Task                            | Time Spent (hrs) |
 |----------|---------------------------------|-----------------:|
 | 28/07/15 |  |  |
 
@@ -20,15 +16,11 @@ This page contains a breakdown of tasks and the time spent by each member of the
 
 | Date     | Task                            | Time Spent (hrs) |
 |----------|---------------------------------|-----------------:|
-| 28/07/15 |  |  || Date     | Task                            | Time Spent (hrs) |
-|----------|---------------------------------|-----------------:|
 | 28/07/15 |  |  |
 
 ### John Law
 
 | Date     | Task                            | Time Spent (hrs) |
-|----------|---------------------------------|-----------------:|
-| 28/07/15 |  |  || Date     | Task                            | Time Spent (hrs) |
 |----------|---------------------------------|-----------------:|
 | 28/07/15 |  |  |
 
@@ -37,15 +29,11 @@ This page contains a breakdown of tasks and the time spent by each member of the
 
 | Date     | Task                            | Time Spent (hrs) |
 |----------|---------------------------------|-----------------:|
-| 28/07/15 |  |  || Date     | Task                            | Time Spent (hrs) |
-|----------|---------------------------------|-----------------:|
 | 28/07/15 |  |  |
 
 ### Nikhil Prasad
 
 | Date     | Task                            | Time Spent (hrs) |
-|----------|---------------------------------|-----------------:|
-| 28/07/15 |  |  || Date     | Task                            | Time Spent (hrs) |
 |----------|---------------------------------|-----------------:|
 | 28/07/15 |  |  |
 
@@ -53,14 +41,10 @@ This page contains a breakdown of tasks and the time spent by each member of the
 
 | Date     | Task                            | Time Spent (hrs) |
 |----------|---------------------------------|-----------------:|
-| 28/07/15 |  |  || Date     | Task                            | Time Spent (hrs) |
-|----------|---------------------------------|-----------------:|
 | 28/07/15 |  |  |
 
 ### Lennon Chen
 
 | Date     | Task                            | Time Spent (hrs) |
-|----------|---------------------------------|-----------------:|
-| 28/07/15 |  |  || Date     | Task                            | Time Spent (hrs) |
 |----------|---------------------------------|-----------------:|
 | 28/07/15 |  |  |
