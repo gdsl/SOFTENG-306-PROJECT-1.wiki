@@ -2,7 +2,7 @@
 
 ### Purpose
 
-* 
+* prepare 5 min presentation (who says what etc.)
 
 
 ### Decisions Made
@@ -12,4 +12,5 @@
 
 ### Assigned Tasks
 
-* 
+* add innovative feature to Gantt chart
+* push advanced functionality further down Gantt chart (split alpha requirements from final requirements)
