@@ -3,6 +3,7 @@
  
 **Wesley Yep (co-leader)**  
 Github ID: [WesleyYep](http://github.com/WesleyYep)  
+
 UPI: wyep266  
 Role: _Testing manager_ - Organising the development of unit tests and manages acceptance testing (NOTE - everyone will be involved in testing)
   
