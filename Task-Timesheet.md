@@ -1,4 +1,4 @@
-This page contains a record of tasks and the time spent by each member of the group.
+This page contains a record of tasks and the time spent by each member of the group throughout the project.
 
 ### Wesley Yep
 
