@@ -2,7 +2,7 @@
 
 ### Purpose
 
-* Prepare for 5 min presentation
+* prepare for 5 min presentation
 
 
 ### Decisions Made
@@ -12,4 +12,6 @@
 
 ### Assigned Tasks
 
-* 
+* finish project plan
+   1. upload WBS/Gantt
+   2. move google docs content to wiki
