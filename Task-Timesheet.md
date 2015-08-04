@@ -1,8 +1,10 @@
-This page contains a breakdown of tasks and the time spent by each member of the group.
+This page contains a record of tasks and the time spent by each member of the group.
 
 ### Wesley Yep
 
-
+| Date     | Task                            | Time Spent (hrs) |
+|----------|---------------------------------|-----------------:|
+| 20/07/15 |  |  |
 
 
 ### Elliot Whiley
