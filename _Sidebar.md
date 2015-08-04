@@ -1,6 +1,9 @@
 * [[Home]]
 * [[Setup]]
 * [[Admin]]
+   * [[Group Details|Admin#wiki-Group-Details]]
+   * [[Meeting Minutes|Admin#wiki-Meeting-Minutes]]
+   * [[Task Timesheet]]
 * [[Project Plan]]
 * Meeting
  * [Meeting 1](https://github.com/gdsl/SOFTENG-306-PROJECT-1/wiki/Meeting-1)
@@ -9,12 +12,3 @@
  * [Meeting 4](https://github.com/gdsl/SOFTENG-306-PROJECT-1/wiki/Meeting-4)
  * [Meeting 5](https://github.com/gdsl/SOFTENG-306-PROJECT-1/wiki/Meeting-5)
  * [Meeting 6](https://github.com/gdsl/SOFTENG-306-PROJECT-1/wiki/Meeting-6)
-
-
-* [Admin](https://github.com/gdsl/SOFTENG-306-PROJECT-1/wiki/Admin)
-- [[Administration]]
-  - [[Group Details|Administration#wiki-Group-Details]]
-  - [[Meeting Minutes|Administration#wiki-Meeting-Minutes]]
-  - [[Task Timesheet]]
-
-
