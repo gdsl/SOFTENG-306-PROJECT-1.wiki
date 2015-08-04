@@ -54,4 +54,25 @@ add_dependencies(test_robot test_robot_generate_messages_cpp)
    
 -If the catkin_make  doesn't work, check the environment variable **$ROS_PACKAGE_PATH**. If it does not include your workspace directory do:  
 `export ROS_PACKAGE_PATH=$ROS_PACKAGE_PATH:[full_path_to_your_workspace]`     
-  
+
+
+----
+Using Eclipse
+----
+_**Note:** Only tested loading the src files onto Eclipse. Have not tested building it from Eclipse. If you know how, write below_  
+Go to your catkin workspace folder. E.g. _~/catkin_ws_  
+Enter on terminal:  
+```
+catkin_make --force-cmake -G"Eclipse CDT4 - Unix Makefiles"
+```  
+This generates the .project files and is placed inside your build folder. _**Note:** The .project file is a hidden file_  
+Then run  
+```
+awk -f $(rospack find mk)/eclipse.awk build/.project > build/.project_with_env && mv build/.project_with_env build/.project
+```  
+
+#### Import project to Eclipse
+Start Eclipse and run **File** --> **Import** --> **Existing projects into workspace**  
+On the Select Root Directory, browse to the package folder inside your build folder. E.g. _~/catkin_ws/build/se306project_  
+
+Project should now be loaded. Complete!
