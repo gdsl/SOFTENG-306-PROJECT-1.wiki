@@ -42,12 +42,14 @@ UPI: jche671
 Role: _Integration manager_ - Manages integration of code so that everything works with each other
 
 
+
 ## Meeting Times
 
 Regular scheduled meeting times outlined below, additional meetings organised as required.
 
 1. Monday: 11:00am - 12:00pm
 2. Thursday: 1:00pm - 2:00pm
+
 
 <a name='Meeting-Minutes'/>
 ## Meeting Minutes
