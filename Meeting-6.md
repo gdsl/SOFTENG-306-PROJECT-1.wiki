@@ -2,7 +2,7 @@
 
 ### Purpose
 
-* 
+* finalise project plan
 
 
 ### Decisions Made
