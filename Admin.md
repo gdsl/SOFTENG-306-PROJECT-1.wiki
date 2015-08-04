@@ -12,32 +12,32 @@ UPI: ewhi352
 Role: _Wiki manager_ - Manages wiki
   
 **Yeu-Shin (Guyver) Fu**  
-Github ID: [gdsl](http://github.com/gdsl) 
+Github ID: [gdsl](http://github.com/gdsl)   
 UPI: yfu959  
 Role: _Code manager_ - Makes sure the code looks tidy and adheres to coding standards and patterns  
   
 **John Law**  
-Github ID: [Wal8800](http://github.com/Wal8800) 
+Github ID: [Wal8800](http://github.com/Wal8800)   
 UPI: klaw428  
 Role: _Requirements & innovation manager_ - Ensures project is following the requirements and should be the person you talk to if you have ideas for innovation   
   
 **Chang kon Han**  
-Github ID: [changkon](http://github.com/changkon) 
+Github ID: [changkon](http://github.com/changkon)   
 UPI: chan743  
 Role: _Interface manager_ - Manages the UI design and the interface design, ie. how the user will run the simulation  
   
 **Nikhil Prasad**  
-Github ID: [nikhilprasad1](http://github.com/nikhilprasad1) 
+Github ID: [nikhilprasad1](http://github.com/nikhilprasad1)   
 UPI: npra508  
 Role: _Project/Plan manager_ - Manages the Microsoft Project document and continually updates the project plan from the trello board  
   
 **Paul Joo**  
-Github ID: [GetOffMyYard](http://github.com/GetOffMyYard) 
+Github ID: [GetOffMyYard](http://github.com/GetOffMyYard)   
 UPI: hjoo488  
 Role: _User manual & Presentation Manager_ - Responsible for the user manual and for group presentations 
   
 **Lennon Chen**  
-Github ID: [lyuraurora](http://github.com/lyuraurora) 
+Github ID: [lyuraurora](http://github.com/lyuraurora)   
 UPI: jche671  
 Role: _Integration manager_ - Manages integration of code so that everything works with each other
 
