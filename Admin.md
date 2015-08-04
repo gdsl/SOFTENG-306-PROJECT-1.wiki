@@ -7,7 +7,7 @@ UPI: wyep266
 Role: _Testing manager_ - Organising the development of unit tests and manages acceptance testing (NOTE - everyone will be involved in testing)
   
 **Elliot Whiley (co-leader)**  
-Github ID: [ElliotWhiley](http://github.com/ElliotWhiley) 
+Github ID: [ElliotWhiley](http://github.com/ElliotWhiley)   
 UPI: ewhi352  
 Role: _Wiki manager_ - Manages wiki
   
