@@ -2,43 +2,43 @@
 ## Group Details
  
 **Name: Wesley Yep (co-leader)**  
+Github ID: [WesleyYep](http://github.com/WesleyYep)  
 UPI: wyep266  
-Github ID: WesleyYep  
 Role: _Testing manager_ - Organising the development of unit tests and manages acceptance testing (NOTE - everyone will be involved in testing)
   
 **Name: Elliot Whiley (co-leader)**  
-UPI: ewhi352  
 Github ID: ElliotWhiley  
+UPI: ewhi352  
 Role: _Wiki manager_ - Manages wiki
   
 **Name: Yeu-Shin (Guyver) Fu**  
-UPI: yfu959  
 Github ID: gdsl  
+UPI: yfu959  
 Role: _Code manager_ - Makes sure the code looks tidy and adheres to coding standards and patterns  
   
 **Name: John Law**  
-UPI: klaw428  
 Github ID: Wal8800  
+UPI: klaw428  
 Role: _Requirements & innovation manager_ - Ensures project is following the requirements and should be the person you talk to if you have ideas for innovation   
   
 **Name: Chang kon Han**  
-UPI: chan743  
 Github ID: changkon  
+UPI: chan743  
 Role: _Interface manager_ - Manages the UI design and the interface design, ie. how the user will run the simulation  
   
 **Name: Nikhil Prasad**  
-UPI: npra508  
 Github ID: nikhilprasad1  
+UPI: npra508  
 Role: _Project/Plan manager_ - Manages the Microsoft Project document and continually updates the project plan from the trello board  
   
 **Name: Paul Joo**  
-UPI: hjoo488  
 Github ID: GetOffMyYard  
+UPI: hjoo488  
 Role: _User manual & Presentation Manager_ - Responsible for the user manual and for group presentations 
   
 **Name: Lennon Chen**  
-UPI: jche671  
 Github ID: lyuraurora  
+UPI: jche671  
 Role: _Integration manager_ - Manages integration of code so that everything works with each other
 
 
