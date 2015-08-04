@@ -1,7 +1,7 @@
 * [[Home]]
 * [[Admin]]
 * [[Project Plan]]
-* [[Running ROS]]
+* [[Setup]]
 * Meeting
  * [Meeting 1](https://github.com/gdsl/SOFTENG-306-PROJECT-1/wiki/Meeting-1)
  * [Meeting 2](https://github.com/gdsl/SOFTENG-306-PROJECT-1/wiki/Meeting-2)
