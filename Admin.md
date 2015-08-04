@@ -8,11 +8,13 @@ Role: _Testing manager_ - Organising the development of unit tests and manages a
   
 **Elliot Whiley (co-leader)**  
 Github ID: [ElliotWhiley](http://github.com/ElliotWhiley)
+
 UPI: ewhi352  
 Role: _Wiki manager_ - Manages wiki
   
 **Yeu-Shin (Guyver) Fu**  
 Github ID: [gdsl](http://github.com/gdsl)
+
 UPI: yfu959  
 Role: _Code manager_ - Makes sure the code looks tidy and adheres to coding standards and patterns  
   
