@@ -1,4 +1,5 @@
-* [Home](https://github.com/gdsl/SOFTENG-306-PROJECT-1/wiki#Test-drive)  
+* [Home](https://github.com/gdsl/SOFTENG-306-PROJECT-1/wiki#Test-drive)
+* [Members](https://github.com/gdsl/SOFTENG-306-PROJECT-1/wiki/members)
 * [Project Plan](https://github.com/gdsl/SOFTENG-306-PROJECT-1/wiki/Project-Plan)  
 * [Running ROS](https://github.com/gdsl/SOFTENG-306-PROJECT-1/wiki/Running-ROS)  
 * Meeting
