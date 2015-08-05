@@ -131,7 +131,7 @@ Regular scheduled meeting times outlined below, additional meetings organised as
 
 | Member      | Task                                                                               |
 |-------------|------------------------------------------------------------------------------------|
-| All         | setup ROS on home PCs/laptops |
-| All         | re-learn Git |
-| All         | brainstorm breakdown of project tasks |
-| Elliot      | find common breaks for alternative meeting times |
+| All         | setup ROS on home PCs/laptops                                                      |
+| All         | re-learn Git                                                                       |
+| All         | brainstorm breakdown of project tasks                                              |
+| Elliot      | find common breaks for alternative meeting times                                   |
