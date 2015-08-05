@@ -38,9 +38,9 @@ UoA ID: 6718005
 Role: _Project/Plan Manager_ - Manage the Microsoft Project document and continually update the project plan from our progress on Trello   
   
 **Paul Joo**  
-Github ID: [GetOffMyYard](http://github.com/GetOffMyYard)   
+Github ID: [GetOffMyGit](https://github.com/GetOffMyGit)   
 UPI: hjoo488  
-UoA ID:   
+UoA ID: 6882497  
 Role: _User Manual & Presentation Manager_ - Responsible for ensuring the user manual stays up to date, and creating presentations for weekly updates and alpha/final demo   
   
 **Lennon Chen**  
