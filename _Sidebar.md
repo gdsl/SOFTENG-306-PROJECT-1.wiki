@@ -2,6 +2,7 @@
 * [[Setup]]
 * [[Admin]]
    * [[Group Details|Admin#wiki-Group-Details]]
+   * [[Meeting Times|Admin#wiki-Meeting-Times]]
    * [[Meeting Minutes|Admin#wiki-Meeting-Minutes]]
    * [[Hours Log]]
 * [[Project Plan]]
