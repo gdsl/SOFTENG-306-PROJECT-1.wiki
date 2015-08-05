@@ -129,5 +129,5 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 03/08/15 | Group meeting | 1 |
 | 27/07/15 | Learn about ROS/Stage/C++ in the lab | 2 |
 | 04/08/15 | Group meeting | 1 |
-| 04/08/15 | Thinking about the class Design for environment | 3 |
+| 04/08/15 | Thinking about the class Design for environment | 1 |
 | 06/08/15 | Group meeting | 1 |
