@@ -20,6 +20,7 @@ This page contains a record of tasks and the time spent by each member of the gr
 |----------|---------------------------------|-----------------:|
 | 22/07/15 | Group meeting | 1 |
 | 22/07/15 | Learn ROS/Stage | 2 |
+| 23/07/15 | Find common breaks for alternative meeting times | 1 |
 | 27/07/15 | Group meeting | 1 |
 | 28/07/15 | Contribute to 'Requirements, Assumptions and Tasks' on Google Docs | 2 |
 | 30/07/15 | Group meeting | 1 |
