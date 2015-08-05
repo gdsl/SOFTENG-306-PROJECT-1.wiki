@@ -16,10 +16,18 @@ This page contains a record of tasks and the time spent by each member of the gr
 | Date     | Task                            | Time Spent (hrs) |
 |----------|---------------------------------|-----------------:|
 | 22/07/15 | Group meeting | 1 |
+| 22/07/15 | Learn ROS/Stage | 2 |
 | 27/07/15 | Group meeting | 1 |
+| 28/07/15 | Contribute to 'Requirements, Assumptions and Tasks' on Google Docs | 2 |
 | 30/07/15 | Group meeting | 1 |
+| 30/07/15 | Learn MS Project | 2 |
+| 31/07/15 | Create Gantt chart using MS Project | 3 |
+| 01/08/15 | Add remaining tasks to Gantt chart, ensure task dependencies set correctly  | 4 |
+| 02/08/15 | Create Work Breakdown Structure (WBS) using MS Visio | 3 |
 | 03/08/15 | Group meeting | 1 |
+| 03/08/15 | Update/format GitHub Wiki | 1 |
 | 04/08/15 | Group meeting | 1 |
+| 05/08/15 | Format GitHub Wiki | 3 |
 | 06/08/15 | Group meeting | 1 |
 
 
