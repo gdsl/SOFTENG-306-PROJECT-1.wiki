@@ -53,7 +53,10 @@ Role: _Integration Manager_ - Manages the integration of code so that all sectio
 <a name='Meeting-Times'/>
 ## Meeting Times
 
-Team timetable:    
+Team timetable:
+- Green = all free
+- Yellow = all free if no 306 lecture    
+- Red = not free   
 
 ![](http://i.imgur.com/3aNMmy9.png?1)
 
