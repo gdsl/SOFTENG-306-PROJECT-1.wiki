@@ -53,7 +53,8 @@ Role: _Integration Manager_ - Manages the integration of code so that all sectio
 <a name='Meeting-Times'/>
 ## Meeting Times
 
-Team timetable:
+Team timetable:    
+
 ![](http://i.imgur.com/3aNMmy9.png?1)
 
 
