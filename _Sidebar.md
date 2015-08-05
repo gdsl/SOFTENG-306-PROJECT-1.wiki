@@ -10,4 +10,6 @@
    * [[Executive Summary]]
    * [[Roles and Responsibilities]]
    * [[Risk Analysis]]
+* [[Testing]]
+   * [[Acceptance Tests]]
 * [[Documentation]]
