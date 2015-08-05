@@ -5,9 +5,12 @@ This page contains a record of tasks and the time spent by each member of the gr
 | Date     | Task                            | Time Spent (hrs) |
 |----------|---------------------------------|-----------------:|
 | 22/07/15 | Group meeting | 1 |
+| 22/07/15 | Learn basic ROS/C++| 2 |
 | 27/07/15 | Group meeting | 1 |
 | 30/07/15 | Group meeting | 1 |
 | 03/08/15 | Group meeting | 1 |
+| 04/08/15 | Created static bitmap, orchard.world and add trunks and poles | 2 |
+| 05/08/15 | Created launch file, edited Gantt descriptions, created page for acceptance tests | 1 |
 | 06/08/15 | Group meeting | 1 |
 
 
