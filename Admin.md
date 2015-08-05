@@ -13,7 +13,7 @@ UPI: ewhi352
 UoA ID: 8369101  
 Role: _Wiki Manager_ - Manages quality, formatting and uploading of GitHub wiki documents  
   
-**Yeu-Shin (Guyver) Fu**  
+**Yeu-Shin (Gyver) Fu**  
 Github ID: [gdsl](http://github.com/gdsl)   
 UPI: yfu959  
 UoA ID: 2907626   
