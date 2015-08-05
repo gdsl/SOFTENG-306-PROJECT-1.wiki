@@ -51,6 +51,7 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 04/08/15 | Group meeting | 1 |
 | 04/08/15 | Robot Code Design and Discussion | 3 |
 | 04/08/15 | Update/format GitHub Wiki |0.5 |
+| 05/08/15 | Launch file learning (consult tutor) | 1.5 |
 | 05/08/15 | Robot Code Design and Discussion | x |
 | 06/08/15 | Group meeting | 1 |
 
