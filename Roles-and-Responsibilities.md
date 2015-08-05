@@ -1,1 +1,1 @@
-Refer to [[Group Details]]
+Refer to [[Group Details|Admin#wiki-Group-Details]]
