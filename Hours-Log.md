@@ -121,7 +121,13 @@ This page contains a record of tasks and the time spent by each member of the gr
 |----------|---------------------------------|-----------------:|
 | 22/07/15 | Group meeting | 1 |
 | 27/07/15 | Group meeting | 1 |
+| 27/07/15 | Learn about ROS/Stage/C++ in the lab | 2 |
+| 28/07/15 | Thinking about the requirements and tasks | 1 |
 | 30/07/15 | Group meeting | 1 |
+| 02/08/15 | Review Gantt Chart | 0.5 |
+| 02/08/15 | Review Work Breakdown Structure | 0.5 |
 | 03/08/15 | Group meeting | 1 |
+| 27/07/15 | Learn about ROS/Stage/C++ in the lab | 2 |
 | 04/08/15 | Group meeting | 1 |
+| 04/08/15 | Thinking about the class Design for environment | 3 |
 | 06/08/15 | Group meeting | 1 |
