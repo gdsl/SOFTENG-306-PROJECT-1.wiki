@@ -8,10 +8,11 @@
    * [[Communication]]
 * [[Project Plan]]
    * [[Executive Summary]]
-   * [[Roles and Responsibilities]]
-   * [[Risk Analysis]]
+   * [[Requirements]]
    * [[Work Breakdown Structure (WBS)]]
+   * [[Roles and Responsibilities]]
    * [[Gantt Chart]]
+   * [[Risk Analysis]]
 * Testing
    * [[Acceptance Tests]]
 * [[Documentation]]
