@@ -1,0 +1,2 @@
+## Week 2 Presentation   
+- [PPTX](https://github.com/gdsl/SOFTENG-306-PROJECT-1/raw/documentation/306PresentationOne.pptx) | [PDF](https://github.com/gdsl/SOFTENG-306-PROJECT-1/raw/documentation/306PresentationOne.pdf)
