@@ -16,7 +16,7 @@ Role: _Wiki Manager_ - Manages quality, formatting and uploading of GitHub wiki 
 **Yeu-Shin (Guyver) Fu**  
 Github ID: [gdsl](http://github.com/gdsl)   
 UPI: yfu959  
-UoA ID:   
+UoA ID: 2907626   
 Role: _Code Manager_ - Ensures our code looks tidy, adheres to coding standards and patterns and follows a cohesive style  
   
 **John Law**  
