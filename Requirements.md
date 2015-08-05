@@ -17,3 +17,11 @@
 - All features unit and acceptance tested
 - GUI dashboard to display current system status/behavior of robots
 - Implementation of an innovative feature
+
+
+### Deliverables
+- Project plan
+- Weekly presentations
+- Alpha demo/presentation
+- Final demo/presentation
+- User manual/code documentation
