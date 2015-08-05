@@ -123,12 +123,15 @@ Regular scheduled meeting times outlined below, additional meetings organised as
 
 **Discussion**
 
-- 
+- greetings/learn each other's names
+- weekly meeting time: Monday 11am-12pm
+- co-leaders: Wesley and Elliot
 
 **Assigned Tasks**
 
 | Member      | Task                                                                               |
 |-------------|------------------------------------------------------------------------------------|
-| All         |                               |
-| All         |  |
-| Elliot |                                               |
+| All         | setup ROS on home PCs/laptops |
+| All         | re-learn Git |
+| All         | brainstorm breakdown of project tasks |
+| Elliot      | find common breaks for alternative meeting times |
