@@ -11,6 +11,7 @@
    * [[Requirements]]
    * [[Work Breakdown Structure]]
    * [[Roles and Responsibilities]]
+   * [[Schedule]]
    * [[Gantt Chart]]
    * [[Risk Analysis]]
    * [[Assumptions]]
