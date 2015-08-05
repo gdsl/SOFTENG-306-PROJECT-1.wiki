@@ -67,7 +67,7 @@ Regular scheduled meeting times outlined below, additional meetings organised as
 <a name='Meeting-Minutes'/>
 ## Meeting Minutes
 
-#### Thursday 30 July, 2015
+### Thursday 30 July, 2015
 
 **Members**
 
