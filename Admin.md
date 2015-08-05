@@ -67,12 +67,77 @@ Regular scheduled meeting times outlined below, additional meetings organised as
 <a name='Meeting-Minutes'/>
 ## Meeting Minutes
 
+
+### Thursday 6 August, 2015
+
+**Members**
+
+- Absent
+  - 
+
+**Discussion**
+
+- 
+
+**Assigned Tasks**
+
+| Member      | Task                                                                               |
+|-------------|------------------------------------------------------------------------------------|
+|  |  |
+
+---
+
+### Tuesday 4 August, 2015
+
+**Members**
+
+- Absent
+  - Wesley (excused - bio lab)
+
+**Discussion**
+
+- Prepared for 5 min presentation (who says what etc.)
+
+**Assigned Tasks**
+
+| Member      | Task                                                                               |
+|-------------|------------------------------------------------------------------------------------|
+| All              | Continue with previously assigned tasks |
+| Elliot/Chang Kon | Add innovative feature to Gantt chart |
+| Elliot/Chang Kon | push advanced functionality further down Gantt chart (split alpha requirements from final requirements) |
+| Elliot | Add google docs to wiki | 
+
+---
+
+**Members**
+
+- Absent
+  - Paul (excused - sick)
+
+**Discussion**
+
+- Assigned members to low-level tasks
+- Gantt/WBS feedback
+- Create 'alpha' branch for stable project which meets alpha requirements (while we continue to develop on Nightly)
+- Consistent package name: 'se306project'
+- Test the code of the other group once finished (e.g. group 1 works on robot nodes, group 2 works on environment, then after development group 1 tests the work of group 2 and vice versa)
+
+**Assigned Tasks**
+
+| Member      | Task                                                                               |
+|-------------|------------------------------------------------------------------------------------|
+| All | Start coding! (preferably peer programming to make sure our fundamentals are solid) |
+| Gyver/Nikhil/John/Chang Kon | Implement robot nodes class hierarchy and basic alpha behaviour |
+| Elliot/Wesley/Lennon/Paul | Simulate basic bitmap environment | 
+
+---
+
 ### Thursday 30 July, 2015
 
 **Members**
 
-- Present
-  - All
+- Absent
+  - None
 
 **Discussion**
 
@@ -88,9 +153,7 @@ Regular scheduled meeting times outlined below, additional meetings organised as
 | All | Try get workspace from Git running on your own computer |
 | All | Keep learning ROS and C++ |
 | Elliot | Work on WBS / Gantt Chart |
-| Paul | Prepare PowerPoint slides for next tuesday's presentation |
-|  |  |
-|  |  | 
+| Paul | Prepare PowerPoint slides for next tuesday's presentation |   
 
 ---
 
@@ -98,8 +161,8 @@ Regular scheduled meeting times outlined below, additional meetings organised as
 
 **Members**
 
-- Present
-  - All
+- Absent
+  - None
 
 **Discussion**
 
@@ -119,8 +182,8 @@ Regular scheduled meeting times outlined below, additional meetings organised as
 
 **Members**
 
-- Present
-  - All
+- Absent
+  - None
 
 **Discussion**
 
