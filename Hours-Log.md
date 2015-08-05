@@ -31,7 +31,7 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 03/08/15 | Group meeting | 1 |
 | 03/08/15 | Update/format GitHub Wiki | 1 |
 | 04/08/15 | Group meeting | 1 |
-| 05/08/15 | Update/format GitHub Wiki | 5 |
+| 05/08/15 | Update/format GitHub Wiki - working on Project Plan | 5 |
 | 06/08/15 | Group meeting | 1 |
 
 
