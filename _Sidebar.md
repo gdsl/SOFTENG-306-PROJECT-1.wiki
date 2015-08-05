@@ -10,6 +10,8 @@
    * [[Executive Summary]]
    * [[Roles and Responsibilities]]
    * [[Risk Analysis]]
+   * [[Work Breakdown Structure (WBS)]]
+   * [[Gantt Chart]]
 * Testing
    * [[Acceptance Tests]]
 * [[Documentation]]
