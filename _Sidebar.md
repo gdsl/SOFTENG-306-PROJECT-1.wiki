@@ -9,7 +9,7 @@
 * [[Project Plan]]
    * [[Executive Summary]]
    * [[Requirements]]
-   * [[Work Breakdown Structure (WBS)]]
+   * [[Work Breakdown Structure]]
    * [[Roles and Responsibilities]]
    * [[Gantt Chart]]
    * [[Risk Analysis]]
