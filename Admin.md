@@ -112,7 +112,7 @@ Regular scheduled meeting times outlined below, additional meetings organised as
 | All         | Keep learning ROS and C++                                                          |
 --- 
 
-#### Wednesday 22 July, 2015
+### Wednesday 22 July, 2015
 
 **Members**
 
