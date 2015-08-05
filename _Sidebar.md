@@ -13,6 +13,7 @@
    * [[Roles and Responsibilities]]
    * [[Gantt Chart]]
    * [[Risk Analysis]]
+   * [[Assumptions]]
 * Testing
    * [[Acceptance Tests]]
 * [[Documentation]]
