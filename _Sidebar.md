@@ -6,3 +6,4 @@
    * [[Meeting Minutes|Admin#wiki-Meeting-Minutes]]
    * [[Hours Log]]
 * [[Project Plan]]
+   * [[Executive Summary]]
