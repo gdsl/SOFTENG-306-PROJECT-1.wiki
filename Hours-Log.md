@@ -90,6 +90,9 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 22/07/15 | Group meeting | 1 |
 | 27/07/15 | Group meeting | 1 |
 | 30/07/15 | Group meeting | 1 |
+| 29/07/15 | Requirements, Task, Assumptions & Innovation Google Docs | 0.5 |
+| 01/08/15 | Presentation Slides | 1 |
+| 04/08/15 | Group meeting (Presentation brief) | 1 |
 | 04/08/15 | Group meeting | 1 |
 | 06/08/15 | Group meeting | 1 |
 
