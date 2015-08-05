@@ -36,10 +36,22 @@ This page contains a record of tasks and the time spent by each member of the gr
 | Date     | Task                            | Time Spent (hrs) |
 |----------|---------------------------------|-----------------:|
 | 22/07/15 | Group meeting | 1 |
+| 22/07/15 | Admin, gather team | 1 |
+| 22/07/15 | Setup git | 0.5 |
+| 22/07/15 | Learn about ROS/Stage/C++ | 2 |
+| 23/07/15 | Setup wiki on git | 0.5 |
 | 27/07/15 | Group meeting | 1 |
+| 28/07/15 | Contribute to 'Requirements, Assumptions and Tasks' on Google Docs | 2 |
 | 30/07/15 | Group meeting | 1 |
+| 01/08/15 | Review Gantt Chart | 0.5 |
+| 01/08/15 | Review Work Breakdown Structure | 0.5 |
+| 01/07/15 | Git Test and Running Robot | 1 |
 | 03/08/15 | Group meeting | 1 |
+| 03/07/15 | Learn about ROS/Stage/C++ | 2 |
 | 04/08/15 | Group meeting | 1 |
+| 04/08/15 | Robot Code Design and Discussion | 3 |
+| 04/08/15 | Update/format GitHub Wiki |0.5 |
+| 05/08/15 | Robot Code Design and Discussion | x |
 | 06/08/15 | Group meeting | 1 |
 
 ### John Law
