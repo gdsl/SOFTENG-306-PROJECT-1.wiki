@@ -76,22 +76,25 @@ Regular scheduled meeting times outlined below, additional meetings organised as
 
 **Discussion**
 
-- 
+- Planned presentation for next tuesday
+- Draft project plan (identify task dependencies/workflow etc.)
+- Overall structure - humans/dogs as robots etc.
+- Push to 'Nightly' branch, with ~weekly merge with Master branch
 
 **Assigned Tasks**
 
 | Member      | Task                                                                               |
 |-------------|------------------------------------------------------------------------------------|
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+| All | Try get workspace from Git running on your own computer |
+| All | Keep learning ROS and C++ |
+| Elliot | Work on WBS / Gantt Chart |
+| Paul | Prepare PowerPoint slides for next tuesday's presentation |
 |  |  |
 |  |  | 
 
 ---
 
-#### Monday 27 July, 2015
+### Monday 27 July, 2015
 
 **Members**
 
