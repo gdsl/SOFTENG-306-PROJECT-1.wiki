@@ -12,7 +12,7 @@ Used for:
 Used for:
 - Working collaboratively on documents (e.g. project requirements)
 
-#### GitHub Wiki Pages
+#### GitHub Wiki Pages   
 Used for:
 - Documenting all tasks
 
