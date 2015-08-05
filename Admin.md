@@ -100,18 +100,16 @@ Regular scheduled meeting times outlined below, additional meetings organised as
 
 **Discussion**
 
-- 
+- we are team 'Test Drive'
+- assigned team roles - refer to 'Group Details' wiki page
+- using Catkin for build automation and GoogleTest for testing
 
 **Assigned Tasks**
 
 | Member      | Task                                                                               |
 |-------------|------------------------------------------------------------------------------------|
-| All         |    |
-|         |                                           |
-|         |                                         |
-|      |   |
-|       |                                    |
-
+| All         | contribute to 'Requirements, Assumptions, and Tasks' Google Doc                    |
+| All         | keep learning ROS and C++                                                          |
 --- 
 
 #### Wednesday 22 July, 2015
