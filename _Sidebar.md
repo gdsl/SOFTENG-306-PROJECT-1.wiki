@@ -7,3 +7,4 @@
    * [[Hours Log]]
 * [[Project Plan]]
    * [[Executive Summary]]
+   * [[Roles and Responsibilities]]
