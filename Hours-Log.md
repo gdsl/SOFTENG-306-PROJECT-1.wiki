@@ -77,10 +77,16 @@ This page contains a record of tasks and the time spent by each member of the gr
 | Date     | Task                            | Time Spent (hrs) |
 |----------|---------------------------------|-----------------:|
 | 22/07/15 | Group meeting | 1 |
+| 22/07/15 | Create trello group and add members | 0.5 |
+| 25/07/15 | Learn ROS concepts. Look at C++ file structure and frameworks for ROS | 2 |
+| 27/07/15 | Practice using ROS and learn concepts | 0.5 |
 | 27/07/15 | Group meeting | 1 |
 | 30/07/15 | Group meeting | 1 |
+| 01/08/15 | Contribute to Google Doc page | 0.5 |
+| 02/08/15 | Learn Microsoft Project and edit Gantt Chart | 3 |
 | 03/08/15 | Group meeting | 1 |
 | 04/08/15 | Group meeting | 1 |
+| 04/08/15 | Learn C++ and edit Robot file code and design | 5 |
 | 06/08/15 | Group meeting | 1 |
 
 ### Nikhil Prasad
