@@ -5,6 +5,7 @@
    * [[Meeting Times|Admin#wiki-Meeting-Times]]
    * [[Meeting Minutes|Admin#wiki-Meeting-Minutes]]
    * [[Hours Log]]
+   * [[Communications]]
 * [[Project Plan]]
    * [[Executive Summary]]
    * [[Roles and Responsibilities]]
