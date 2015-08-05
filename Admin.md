@@ -100,16 +100,16 @@ Regular scheduled meeting times outlined below, additional meetings organised as
 
 **Discussion**
 
-- we are team 'Test Drive'
-- assigned team roles - refer to 'Group Details' wiki page
-- using Catkin for build automation and GoogleTest for testing
+- We are team 'Test Drive'
+- Assigned team roles - refer to 'Group Details' wiki page
+- Using Catkin for build automation and GoogleTest for testing
 
 **Assigned Tasks**
 
 | Member      | Task                                                                               |
 |-------------|------------------------------------------------------------------------------------|
-| All         | contribute to 'Requirements, Assumptions, and Tasks' Google Doc                    |
-| All         | keep learning ROS and C++                                                          |
+| All         | Contribute to 'Requirements, Assumptions, and Tasks' Google Doc                    |
+| All         | Keep learning ROS and C++                                                          |
 --- 
 
 #### Wednesday 22 July, 2015
@@ -121,15 +121,15 @@ Regular scheduled meeting times outlined below, additional meetings organised as
 
 **Discussion**
 
-- greetings/learn each other's names
-- weekly meeting time: Monday 11am-12pm
-- co-leaders: Wesley and Elliot
+- Greetings/learn each other's names
+- Weekly meeting time: Monday 11am-12pm
+- Co-leaders: Wesley and Elliot
 
 **Assigned Tasks**
 
 | Member      | Task                                                                               |
 |-------------|------------------------------------------------------------------------------------|
-| All         | setup ROS on home PCs/laptops                                                      |
-| All         | re-learn Git                                                                       |
-| All         | brainstorm breakdown of project tasks                                              |
-| Elliot      | find common breaks for alternative meeting times                                   |
+| All         | Setup ROS on home PCs/laptops                                                      |
+| All         | Re-learn Git                                                                       |
+| All         | Brainstorm breakdown of project tasks                                              |
+| Elliot      | Find common breaks for alternative meeting times                                   |
