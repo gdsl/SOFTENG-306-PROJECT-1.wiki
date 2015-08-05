@@ -1,4 +1,4 @@
-Our team will aim to manage the following risks throughout the project lifecycle:
+Our team will aim to mitigate and manage the following risks throughout the project lifecycle:
 
 | Description | Impact | Probability | Management Strategy |
 | ----------- | ------------ | --------------- | ------------------ |
