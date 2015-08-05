@@ -60,10 +60,15 @@ This page contains a record of tasks and the time spent by each member of the gr
 | Date     | Task                            | Time Spent (hrs) |
 |----------|---------------------------------|-----------------:|
 | 22/07/15 | Group meeting | 1 |
+| 22/07/15 | Learn basic ROS/C++ in the lab | 2 |
 | 27/07/15 | Group meeting | 1 |
+| 28/07/15 | Contribute to 'Requirements, Assumptions and Tasks' on Google Docs | 2 |
+| 29/07/15 | Publisher/Subscriber tutorial | 2 |
 | 30/07/15 | Group meeting | 1 |
 | 03/08/15 | Group meeting | 1 |
 | 04/08/15 | Group meeting | 1 |
+| 04/08/15 | Created initial robot UML diagram | 0.5 |
+| 05/08/15 | Robot class design discussion | 2 |
 | 06/08/15 | Group meeting | 1 |
 
 
