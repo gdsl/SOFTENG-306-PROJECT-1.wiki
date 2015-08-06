@@ -76,3 +76,9 @@ Start Eclipse and run **File** --> **Import** --> **Existing projects into works
 On the Select Root Directory, browse to the package folder inside your build folder. E.g. _~/catkin_ws/build/se306project_  
 
 Project should now be loaded. Complete!
+
+Now for Guyver all ROS stuff is magically not loaded.
+-open terminal 
+-source devel/setup.bash  (if you dont have it written to bashrc)
+-to launch eclipse by terminal move to eclipse dir then
+./eclipse 
