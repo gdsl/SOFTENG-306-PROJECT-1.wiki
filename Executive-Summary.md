@@ -1,1 +1,3 @@
-asdf
+The aim of this project is to develop a simulation tool for testing harvesting robots in kiwifruit orchards. These robots will be able to navigate their environment, communicate with each other and avoid obstacles such as humans and animals. The simulation tool is to be developed using Robot Operating System (ROS) and Stage, which run on Linux operating system.
+
+The simulation involves an orchard with configurable features such as the number of kiwifruit rows and the spacing of kiwifruit trees. A picker robot moves along the orchard rows, picking kiwifruit and placing them in buckets. When full, the picker robot messages a carrier robot to come and collect the full bucket of kiwifruit, replacing it with an empty bucket. The robots will encounter obstacles throughout the orchard such as trained workers and visitors who have not experienced them before, and will react accordingly to avoid collisions.
