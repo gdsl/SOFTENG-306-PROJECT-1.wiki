@@ -93,6 +93,9 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 04/08/15 | Group meeting | 1 |
 | 04/08/15 | Learn C++ and edit Robot file code and design | 5 |
 | 06/08/15 | Group meeting | 1 |
+| 07/08/15 | Look into navigation library in ROS and laser sensor information | 2 |
+| 08/08/15 | Find out how to use laser sensor information for obstacle avoidance | 1 |
+| 09/08/15 | Do 306 lab at home and implement laser sensor into project in our world files | 4 |
 
 ### Nikhil Prasad
 
