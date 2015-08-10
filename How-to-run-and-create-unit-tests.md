@@ -9,6 +9,7 @@ refer to test/testRobot.cpp or example code in 4.Writing tests http://wiki.ros.o
 First add all the .cpp file that you are testing as libraries in the CMakefile
 Example:
 
+
 addLibrary(PickerRobotLib src/PickerRobot.cpp)
 target_link_libraries(PickerRobotLib Robot Entity ${catkin_LIBRARIES})  
 
@@ -18,6 +19,7 @@ catkin_add_gtest(name_of_test, test/name_of_test.cpp)
 target_link_libraries(name_of_test lib1 ${catkin_LIBRARIES})
 
 Example:
+
 catkin_add_gtest(testRobot test/testRobot.cpp)
 target_link_libraries(testRobot PickerRobotLib ${catkin_LIBRARIES})
 
