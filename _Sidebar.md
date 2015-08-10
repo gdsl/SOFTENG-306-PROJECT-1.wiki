@@ -17,6 +17,6 @@
    * [[Assumptions]]
 * Testing
    * [[Acceptance Tests]]
-   * [[Acceptance Tests]]
+   * [[How to run and create unit test]]
 * [[Presentations]]
 * [[Documentation]]
