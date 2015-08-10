@@ -5,6 +5,7 @@ Example:
 refer to test/testRobot.cpp or example code in 4.Writing tests http://wiki.ros.org/gtest
 
 **Configuring the CMakefile for testing**
+
 First add all the .cpp file that you are testing as libraries in the CMakefile
 Example:
 
