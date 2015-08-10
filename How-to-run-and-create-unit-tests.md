@@ -1,0 +1,34 @@
+1. Creating unit test cpp file
+Example:
+
+refer to test/testRobot.cpp or example code in 4.Writing tests http://wiki.ros.org/gtest
+
+2. Configuring the CMakefile for testing
+First add all the .cpp file that you are testing as libraries in the CMakefile
+Example:
+
+addLibrary(PickerRobotLib src/PickerRobot.cpp)
+target_link_libraries(PickerRobotLib Robot Entity ${catkin_LIBRARIES})  
+
+Then add the unit test file within the CATKIN_ENABLE_TESTING by adding these line  
+
+catkin_add_gtest(name_of_test, test/name_of_test.cpp)
+target_link_libraries(name_of_test lib1 ${catkin_LIBRARIES})
+
+Example:
+catkin_add_gtest(testRobot test/testRobot.cpp)
+target_link_libraries(testRobot PickerRobotLib ${catkin_LIBRARIES})
+
+3. building and running the unit test
+
+To run all the test in your workspace
+
+catkin_make run_tests
+
+To run all the test for a particular package
+
+catkin_make run_tests_se306project
+
+To run a particular test
+
+catkin_make run_tests_se306project_gtest_testRobot
