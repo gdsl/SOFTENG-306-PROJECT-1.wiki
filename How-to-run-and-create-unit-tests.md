@@ -7,8 +7,8 @@ refer to test/testRobot.cpp or example code in 4.Writing tests http://wiki.ros.o
 **Configuring the CMakefile for testing**
 
 First add all the .cpp file that you are testing as libraries in the CMakefile
-Example:
 
+Example:
 
 addLibrary(PickerRobotLib src/PickerRobot.cpp)
 target_link_libraries(PickerRobotLib Robot Entity ${catkin_LIBRARIES})  
