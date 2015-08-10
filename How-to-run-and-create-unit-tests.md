@@ -1,6 +1,6 @@
 **Creating unit test cpp file**
 
-Example:
+_Example:_
 
 refer to test/testRobot.cpp or example code in 4.Writing tests http://wiki.ros.org/gtest
 
@@ -8,7 +8,7 @@ refer to test/testRobot.cpp or example code in 4.Writing tests http://wiki.ros.o
 
 First add all the .cpp file that you are testing as libraries in the CMakefile
 
-Example:
+_Example:_
 
 addLibrary(PickerRobotLib src/PickerRobot.cpp)
 
@@ -19,7 +19,7 @@ Then add the unit test file within the CATKIN_ENABLE_TESTING by adding these lin
 catkin_add_gtest(name_of_test, test/name_of_test.cpp)
 target_link_libraries(name_of_test lib1 ${catkin_LIBRARIES})
 
-Example:
+_Example:_
 
 catkin_add_gtest(testRobot test/testRobot.cpp)
 
