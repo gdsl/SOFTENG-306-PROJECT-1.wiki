@@ -25,7 +25,11 @@ catkin_add_gtest(testRobot test/testRobot.cpp)
 
 target_link_libraries(testRobot PickerRobotLib ${catkin_LIBRARIES})
 
-**building and running the unit test**
+**building and running the unit test** (in the rosws directory)
+
+To build all the test
+
+catkin_make tests
 
 To run all the test in your workspace
 
