@@ -6,7 +6,7 @@ refer to test/testRobot.cpp or example code in 4.Writing tests http://wiki.ros.o
 
 **Configuring the CMakefile for testing**
 
-First add all the .cpp file that you are testing as libraries in the CMakefile
+First add all the .cpp file that you are testing as libraries in the CMakefile. Make sure the libraries name is not the same as the executable name ie PickerRobotLib instead of PickerRobot
 
 _Example:_
 
