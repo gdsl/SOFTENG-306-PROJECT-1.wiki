@@ -114,6 +114,10 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 04/08/15 | Robot Code Design | 2 |
 | 05/08/15 | Learn about ROS/Stage/C++ | 2 |
 | 06/08/15 | Group meeting | 1 |
+| 09/08/15 | Learning about the Navigation Stack | 1.5 |
+| 09/08/15 | Adjusting Robot models | 0.25 |
+| 09/08/15 | Coding Picker and Carrier (movement) | 2 |
+| 10/08/15 | Group meeting | 1 |
 
 ### Paul Joo
 
