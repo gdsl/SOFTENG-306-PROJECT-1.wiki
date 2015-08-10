@@ -49,7 +49,7 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 30/07/15 | Group meeting | 1 |
 | 01/08/15 | Review Gantt Chart | 0.5 |
 | 01/08/15 | Review Work Breakdown Structure | 0.5 |
-| 01/07/15 | Git Test and Running Robot | 1 |
+| 01/08/15 | Git Test and Running Robot | 1 |
 | 03/08/15 | Group meeting | 1 |
 | 03/07/15 | Learn about ROS/Stage/C++ | 2 |
 | 04/08/15 | Group meeting | 1 |
