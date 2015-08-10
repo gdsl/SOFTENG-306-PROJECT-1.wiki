@@ -36,3 +36,8 @@ catkin_make run_tests_se306project
 To run a particular test
 
 catkin_make run_tests_se306project_gtest_testRobot
+
+Resources
+
+* http://docs.ros.org/api/catkin/html/howto/format2/index.html#configuring-and-running-unit-tests
+* http://wiki.ros.org/gtest
