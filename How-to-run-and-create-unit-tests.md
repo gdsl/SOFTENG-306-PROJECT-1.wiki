@@ -11,6 +11,7 @@ First add all the .cpp file that you are testing as libraries in the CMakefile
 Example:
 
 addLibrary(PickerRobotLib src/PickerRobot.cpp)
+
 target_link_libraries(PickerRobotLib Robot Entity ${catkin_LIBRARIES})  
 
 Then add the unit test file within the CATKIN_ENABLE_TESTING by adding these line  
@@ -21,6 +22,7 @@ target_link_libraries(name_of_test lib1 ${catkin_LIBRARIES})
 Example:
 
 catkin_add_gtest(testRobot test/testRobot.cpp)
+
 target_link_libraries(testRobot PickerRobotLib ${catkin_LIBRARIES})
 
 **building and running the unit test**
