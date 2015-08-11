@@ -4,15 +4,13 @@ This page contains a record of tasks and the time spent by each member of the gr
 
 | Date     | Task                            | Time Spent (hrs) |
 |----------|---------------------------------|-----------------:|
-| 22/07/15 | Group meeting | 1 |
 | 22/07/15 | Learn basic ROS/C++| 2 |
-| 27/07/15 | Group meeting | 1 |
-| 30/07/15 | Group meeting | 1 |
-| 03/08/15 | Group meeting | 1 |
 | 04/08/15 | Created static bitmap, orchard.world and add trunks and poles | 2 |
 | 05/08/15 | Created launch file, edited Gantt descriptions, created page for acceptance tests | 1 |
-| 06/08/15 | Group meeting | 1 |
-| 10/08/15 | Group meeting | 1 |
+| 07/08/15 | Update models file to make person and dog model | 2 |
+| 08/08/15 | Began work on GUI and launching from GUI | 2 |
+| 10/08/15 | Working on getting status messages from robots into GUI | 6 |
+| 11/08/15 | More work on status messages showing in GUI | 6 |
 
 
 ### Elliot Whiley
