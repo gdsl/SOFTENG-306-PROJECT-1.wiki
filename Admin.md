@@ -71,6 +71,33 @@ Regular scheduled meeting times outlined below, additional meetings organised as
 ## Meeting Minutes
 
 
+### Monday 10 August, 2015
+
+**Members**
+
+- Absent
+  - None
+
+**Discussion**
+
+- Progress reports and further task assignments
+- Must get testing and GUI sorted by thursday
+- Alpha demo requirements up on Piazza
+- Each member should have some visual 'evidence' of something they've been working on for the alpha demo
+- Each member should have written atleast 1 unit test before the alpha demo
+
+**Assigned Tasks**
+
+| Member      | Task                                                                               |
+|-------------|------------------------------------------------------------------------------------|
+| Wesley, Elliot, Paul, Lennon | Display robot status in GUI |
+| Gyver, Nikhil | Refine robot movement + interaction between picker and carrier |
+| Chang Kon | Obtain info from robot laser sensors |
+| John | Testing framework |
+| All | Unit testing |
+
+---
+
 ### Thursday 6 August, 2015
 
 **Members**
@@ -80,13 +107,19 @@ Regular scheduled meeting times outlined below, additional meetings organised as
 
 **Discussion**
 
-- 
+- Class hierarchy (refer to Wiki Issues for diagram)
+- Feedback on project plan
 
 **Assigned Tasks**
 
 | Member      | Task                                                                               |
 |-------------|------------------------------------------------------------------------------------|
-|  |  |
+| Wesley | Create GUI to show system status |
+| John | Implement dog robot |
+| Paul, Elliot | Log system status to show robot behaviour |
+| Gyver, Nikhil | Implement picker/carrier behaviour |
+| Elliot | Finalise Project Plan |
+| All | Research how to use google test framework |
 
 ---
 
