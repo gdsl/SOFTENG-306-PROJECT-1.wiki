@@ -35,6 +35,8 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 05/08/15 | Update/format GitHub Wiki - working on Project Plan | 5 |
 | 06/08/15 | Group meeting | 1 |
 | 10/08/15 | Group meeting | 1 |
+| 10/08/15 | Working on showing robot status in GUI | 2 |
+
 
 
 
