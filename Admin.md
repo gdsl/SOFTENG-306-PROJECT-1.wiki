@@ -103,7 +103,7 @@ Regular scheduled meeting times outlined below, additional meetings organised as
 **Members**
 
 - Absent
-  - 
+  - None
 
 **Discussion**
 
