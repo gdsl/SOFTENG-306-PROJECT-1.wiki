@@ -131,8 +131,9 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 10/08/15 | Group meeting | 1 |
 | 10/08/15 | Project environment fixes | 0.5 |
 | 10/08/15 | Robot Navigation & Path finding | 1.5 |
-| 11/08/15 | Testing | 1.5 |
-| 11/08/15 | Robot Navigation | 1.0 |
+| 11/08/15 | Testing | 2 |
+| 11/08/15 | Robot Navigation | 2.0 |
+| 11/08/15 | Project Plan Review | 0.5 |
 
 
 ### Paul Joo
