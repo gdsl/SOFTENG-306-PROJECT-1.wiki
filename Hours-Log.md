@@ -12,6 +12,7 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 04/08/15 | Created static bitmap, orchard.world and add trunks and poles | 2 |
 | 05/08/15 | Created launch file, edited Gantt descriptions, created page for acceptance tests | 1 |
 | 06/08/15 | Group meeting | 1 |
+| 10/08/15 | Group meeting | 1 |
 
 
 ### Elliot Whiley
@@ -33,6 +34,8 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 04/08/15 | Group meeting | 1 |
 | 05/08/15 | Update/format GitHub Wiki - working on Project Plan | 5 |
 | 06/08/15 | Group meeting | 1 |
+| 10/08/15 | Group meeting | 1 |
+
 
 
 ### Yeu-Shin (Gyver) Fu
@@ -59,6 +62,8 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 05/08/15 | Robot Code Design and Discussion | 2 |
 | 06/08/15 | Robot Code Design (fixing problem of undefined reference)| 2 |
 | 06/08/15 | Group meeting | 1 |
+| 10/08/15 | Group meeting | 1 |
+
 
 ### John Law
 
@@ -75,6 +80,8 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 04/08/15 | Created initial robot UML diagram | 0.5 |
 | 05/08/15 | Robot class design discussion | 2 |
 | 06/08/15 | Group meeting | 1 |
+| 10/08/15 | Group meeting | 1 |
+
 
 
 ### Chang kon Han
@@ -96,6 +103,8 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 07/08/15 | Look into navigation library in ROS and laser sensor information | 2 |
 | 08/08/15 | Find out how to use laser sensor information for obstacle avoidance | 1 |
 | 09/08/15 | Do 306 lab at home and implement laser sensor into project in our world files | 4 |
+| 10/08/15 | Group meeting | 1 |
+
 
 ### Nikhil Prasad
 
@@ -119,6 +128,7 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 09/08/15 | Coding Picker and Carrier (movement) | 2 |
 | 10/08/15 | Group meeting | 1 |
 
+
 ### Paul Joo
 
 | Date     | Task                            | Time Spent (hrs) |
@@ -132,6 +142,8 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 04/08/15 | Group meeting (Presentation brief) | 1 |
 | 04/08/15 | Group meeting | 1 |
 | 06/08/15 | Group meeting | 1 |
+| 10/08/15 | Group meeting | 1 |
+
 
 ### Lennon Chen
 
@@ -149,3 +161,4 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 04/08/15 | Group meeting | 1 |
 | 04/08/15 | Thinking about the class Design for environment | 1 |
 | 06/08/15 | Group meeting | 1 |
+| 10/08/15 | Group meeting | 1 |
