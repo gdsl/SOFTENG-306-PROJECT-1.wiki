@@ -129,6 +129,10 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 09/08/15 | Adjusting Robot models | 0.25 |
 | 09/08/15 | Coding Picker and Carrier (movement) | 2 |
 | 10/08/15 | Group meeting | 1 |
+| 10/08/15 | Project environment fixes | 0.5 |
+| 10/08/15 | Robot Navigation & Path finding | 1.5 |
+| 11/08/15 | Testing | 1.5 |
+| 11/08/15 | Robot Navigation | 1.0 |
 
 
 ### Paul Joo
