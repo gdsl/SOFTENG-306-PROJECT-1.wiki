@@ -69,19 +69,17 @@ This page contains a record of tasks and the time spent by each member of the gr
 
 | Date     | Task                            | Time Spent (hrs) |
 |----------|---------------------------------|-----------------:|
-| 22/07/15 | Group meeting | 1 |
 | 22/07/15 | Learn basic ROS/C++ in the lab | 2 |
-| 27/07/15 | Group meeting | 1 |
 | 28/07/15 | Contribute to 'Requirements, Assumptions and Tasks' on Google Docs | 2 |
 | 29/07/15 | Publisher/Subscriber tutorial | 2 |
-| 30/07/15 | Group meeting | 1 |
-| 03/08/15 | Group meeting | 1 |
-| 04/08/15 | Group meeting | 1 |
 | 04/08/15 | Created initial robot UML diagram | 0.5 |
 | 05/08/15 | Robot class design discussion | 2 |
-| 06/08/15 | Group meeting | 1 |
-| 10/08/15 | Group meeting | 1 |
-
+| 06/08/15 | Researching unit test in ros | 1 |
+| 07/08/15 | Creating animal/person classes and node | 3 |
+| 08/08/15 | Implementing animal behaviour | 1 |
+| 09/08/15 | Implementing animal behaviour | 2 |
+| 11/08/15 | Worked on making unit test with int main() in it writing test wiki page | 1 |
+| 12/08/15 | Implement animal/person behaviour with new movements | 6 |
 
 
 ### Chang kon Han
