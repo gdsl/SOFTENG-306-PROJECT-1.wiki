@@ -25,7 +25,7 @@ UPI: klaw428
 UoA ID: 8420173  
 Role: _Requirements & Innovation Manager_ - Ensures our project fulfills the requirements and manages innovation within the project
   
-**Chang kon Han**  
+**Chang Kon Han**  
 Github ID: [changkon](http://github.com/changkon)   
 UPI: chan743  
 UoA ID:   
