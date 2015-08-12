@@ -10,7 +10,7 @@ First add all the .cpp file that you are testing as libraries in the CMakefile. 
 
 _Example:_
 
-addLibrary(PickerRobotLib src/PickerRobot.cpp)
+add_library(PickerRobotLib src/PickerRobot.cpp)
 
 target_link_libraries(PickerRobotLib Robot Entity ${catkin_LIBRARIES})  
 
