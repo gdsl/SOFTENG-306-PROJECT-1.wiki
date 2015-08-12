@@ -34,6 +34,8 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 06/08/15 | Group meeting | 1 |
 | 10/08/15 | Group meeting | 1 |
 | 10/08/15 | Working on showing robot status in GUI | 2 |
+| 11/08/15 | Working on showing alphaPerson status in GUI | 4 |
+| 12/08/15 | Working on showing alphaPerson status in GUI | 3 |
 
 
 
