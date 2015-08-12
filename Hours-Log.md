@@ -62,8 +62,11 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 05/08/15 | Robot Code Design and Discussion | 2 |
 | 06/08/15 | Robot Code Design (fixing problem of undefined reference)| 2 |
 | 06/08/15 | Group meeting | 1 |
+| 08/08/15 | Robot Code Design and Discussion | 5 |
+| 09/08/15 | Robot Code Design and Discussion | 3 |
 | 10/08/15 | Group meeting | 1 |
-
+| 11/08/15 | Robot Code (fix listener and rotation)| 2 |
+| 12/08/15 | Fix accuration problem for movement and add visualsation for animal| 1 |
 
 ### John Law
 
