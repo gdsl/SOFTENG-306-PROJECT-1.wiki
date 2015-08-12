@@ -1,10 +1,10 @@
-**Creating unit test cpp file**
+## Creating unit test cpp file
 
 _Example:_
 
 refer to test/testRobot.cpp or example code in 4.Writing tests http://wiki.ros.org/gtest
 
-**Configuring the CMakefile for testing**
+## Configuring the CMakefile for testing
 
 First add all the .cpp file that you are testing as libraries in the CMakefile. Make sure the libraries name is not the same as the executable name ie PickerRobotLib instead of PickerRobot
 
@@ -25,7 +25,7 @@ catkin_add_gtest(testRobot test/testRobot.cpp)
 
 target_link_libraries(testRobot PickerRobotLib ${catkin_LIBRARIES})
 
-##building and running the unit test (in the rosws directory)
+## Building and running the unit test (in the rosws directory)
 
 **To build and run all tests, run script test.sh in se306project directory**
 
@@ -45,7 +45,7 @@ To run a particular test
 
 catkin_make run_tests_se306project_gtest_testRobot
 
-Resources
+#### Resources
 
 * http://docs.ros.org/api/catkin/html/howto/format2/index.html#configuring-and-running-unit-tests
 * http://wiki.ros.org/gtest
