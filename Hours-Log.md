@@ -172,4 +172,9 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 04/08/15 | Group meeting | 1 |
 | 04/08/15 | Thinking about the class Design for environment | 1 |
 | 06/08/15 | Group meeting | 1 |
+| 10/08/15 | Learning navigation and stages | 2 |
 | 10/08/15 | Group meeting | 1 |
+| 10/08/15 | Working on obstacle detection | 4 |
+| 11/08/15 | Working on obstacle detection | 5 |
+| 12/08/15 | Working on gtest | 2 |
+
