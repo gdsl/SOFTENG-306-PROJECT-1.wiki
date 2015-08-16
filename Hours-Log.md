@@ -174,7 +174,7 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 06/08/15 | Group meeting | 1 |
 | 10/08/15 | Learning navigation and stages | 2 |
 | 10/08/15 | Group meeting | 1 |
-| 10/08/15 | Working on obstacle detection | 4 |
-| 11/08/15 | Working on obstacle detection | 5 |
+| 10/08/15 | Working on obstacle detection | 5 |
+| 11/08/15 | Working on obstacle detection | 6 |
 | 12/08/15 | Working on gtest | 2 |
 
