@@ -94,10 +94,9 @@ Regular scheduled meeting times outlined below, additional meetings organised as
 |-------------|------------------------------------------------------------------------------------|
 | Paul | Dynamically add elements to panel based on number of robots created |
 | Guyver | Robot detection/avoidance |
-| Lennon/John | Picker/carrier navigate around environment/divide up work |
+| Lennon/John/Nikhil | Picker/carrier navigate around environment/divide up work & create invisible nodes around sides of orchard for navigation |
 | Chang Kon/Elliot | Configurable world file - create based on values entered in GUI |
-| Wesley |  |
-| Nikhil |  |
+| Wesley | Working with Paul on GUI, integrating with configurable settings, extra human and animal behaviours |
 
 ---
 
