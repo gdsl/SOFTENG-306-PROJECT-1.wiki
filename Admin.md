@@ -98,8 +98,6 @@ Regular scheduled meeting times outlined below, additional meetings organised as
 | Chang Kon/Elliot | Configurable world file - create based on values entered in GUI |
 | Wesley |  |
 | Nikhil |  |
-|  |  |
-|  |  |
 
 ---
 
