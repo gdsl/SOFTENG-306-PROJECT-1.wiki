@@ -70,6 +70,57 @@ Regular scheduled meeting times outlined below, additional meetings organised as
 <a name='Meeting-Minutes'/>
 ## Meeting Minutes
 
+### Monday 17 August, 2015
+
+**Members**
+
+- Absent
+  - Chang Kon
+
+**Discussion**
+
+- Increase space between orchard rows and environment boundary (on all sides)
+- Add trained worker robot - picks up kiwifruit tat robots miss
+- Add cat robot - slightly different behaviour to dog
+- Prepare for update presentation
+- Add more specialised functionality to Robot/Human/Animal classes
+- Make driveway bigger
+- Add 'beacon' nodes to end of orchard rows to guide robots - robots store queue of beacon nodes and remove each one after visiting it
+- Spawn robots at driveway
+
+**Assigned Tasks**
+
+| Member      | Task                                                                               |
+|-------------|------------------------------------------------------------------------------------|
+| Paul | Dynamically add elements to panel based on number of robots created |
+| Guyver | Robot detection/avoidance |
+| Lennon/John | Picker/carrier navigate around environment/divide up work |
+| Chang Kon/Elliot | Configurable world file - create based on values entered in GUI |
+| Wesley |  |
+| Nikhil |  |
+|  |  |
+|  |  |
+
+---
+
+### Thursday 13 August, 2015
+
+**Members**
+
+- Absent
+  - None
+
+**Discussion**
+
+- Everyone working on 370 assignment over weekend, continue working on 306 next Monday
+
+**Assigned Tasks**
+
+| Member      | Task                                                                               |
+|-------------|------------------------------------------------------------------------------------|
+| All | Add tasks to 'TO DO' wiki issue to start on after the weekend |
+
+---
 
 ### Monday 10 August, 2015
 
