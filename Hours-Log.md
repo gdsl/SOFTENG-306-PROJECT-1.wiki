@@ -36,6 +36,7 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 10/08/15 | Working on showing robot status in GUI | 2 |
 | 11/08/15 | Working on showing alphaPerson status in GUI | 4 |
 | 12/08/15 | Working on showing alphaPerson status in GUI | 3 |
+| 18/08/15 | Configurable world file research | 1 |
 
 
 
@@ -177,4 +178,3 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 10/08/15 | Working on obstacle detection | 5 |
 | 11/08/15 | Working on obstacle detection | 6 |
 | 12/08/15 | Working on gtest | 2 |
-
