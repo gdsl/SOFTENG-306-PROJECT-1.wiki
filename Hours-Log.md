@@ -104,6 +104,8 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 10/08/15 | Help group members with ROS | 1 |
 | 11/08/15 | Do peer programming. Fix world model files | 1 |
 | 11/08/15 | Look into obstacle detection and update GUI | 4 |
+| 17/07/15 | XML and generator design and search for library and API | 3 |
+| 18/07/15 | Complete generator using TinyXML | 4 |
 
 
 ### Nikhil Prasad
