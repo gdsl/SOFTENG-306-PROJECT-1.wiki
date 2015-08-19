@@ -150,6 +150,7 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 04/08/15 | Group meeting | 1 |
 | 06/08/15 | Group meeting | 1 |
 | 10/08/15 | Group meeting | 1 |
+| 11/08/15 | Show Status of Carrier Robot on GUI | 4 |
 
 
 ### Lennon Chen
