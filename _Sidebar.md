@@ -20,3 +20,4 @@
    * [[How to run and create unit tests]]
 * [[Presentations]]
 * [[Documentation]]
+* [[Generator]]
