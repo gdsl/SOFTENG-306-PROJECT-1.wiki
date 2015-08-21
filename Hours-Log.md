@@ -11,7 +11,6 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 08/08/15 | Began work on GUI and launching from GUI | 2 |
 | 10/08/15 | Working on getting status messages from robots into GUI | 6 |
 | 11/08/15 | More work on status messages showing in GUI | 6 |
-| 11/08/15 | More work on status messages showing in GUI | 6 |
 | 17/08/15 | GUI dynamically generating information panels for robots | 4 |
 | 18/08/15 | Integrating generation of world file into GUI | 3 |
 | 19/08/15 | Added generation of launch file | 3 |
