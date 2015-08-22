@@ -35,7 +35,7 @@ Role: _Interface Manager_ - Manages the development of the user interface to dis
 Github ID: [nikhilprasad1](http://github.com/nikhilprasad1)   
 UPI: npra508  
 UoA ID: 6718005  
-Role: _Project/Plan Manager_ - Manage the Microsoft Project document and continually update the project plan from our progress on Trello   
+Role: _Project/Plan Manager_ - Manage the Microsoft Project document and continually update the project plan from our progress on GitHub 
   
 **Paul Joo**  
 Github ID: [GetOffMyGit](https://github.com/GetOffMyGit)   
