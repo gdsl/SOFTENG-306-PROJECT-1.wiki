@@ -137,6 +137,15 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 11/08/15 | Testing | 2 |
 | 11/08/15 | Robot Navigation | 2.0 |
 | 11/08/15 | Project Plan Review | 0.5 |
+| 11/08/15 | World changes | 1 |
+| 17/08/15 | Picker Robot Navigation | 3 |
+| 18/08/15 | Picker Robot Navigation | 5 |
+| 19/08/15 | Picker Robot Navigation | 3 |
+| 20/08/15 | Picker and Beacon bug fixes | 0.5 |
+| 21/08/15 | Picker Robot Navigation | 2 |
+| 21/08/15 | Picker State overhaul | 2.5 |
+| 22/08/15 | Picker Navigation refinement | 1 |
+| 22/08/15 | Split Picker work loads | 3 |
 
 
 ### Paul Joo
