@@ -70,6 +70,33 @@ Regular scheduled meeting times outlined below, additional meetings organised as
 <a name='Meeting-Minutes'/>
 ## Meeting Minutes
 
+### Thursday 20 August, 2015
+
+**Members**
+
+- Absent
+  - None
+
+**Discussion**
+
+- Pickers move from driveway to their allocated row node all at the same time
+- Divide picker/carrier work up depending on number of robots generated
+- Everyone add to documentation of major design decisions
+
+**Assigned Tasks**
+
+| Member      | Task                                                                               |
+|-------------|------------------------------------------------------------------------------------|
+| Everyone | Documentation |
+| Lennon/John | Divide work up between pickers/carriers |
+| Elliot | Implement cat |
+| John | Work on implementing other types of humans |
+| Chang Kon/Wesley | Finish configurable world file/generator |
+| Guyver/Nikhil | Finish obstacle detection/avoidance + picker routing |
+| Paul | Implement randomly generated weeds |
+
+---
+
 ### Monday 17 August, 2015
 
 **Members**
