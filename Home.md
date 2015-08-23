@@ -1,14 +1,27 @@
 # Team Test Drive
 Welcome to the SOFTENG-306-PROJECT-1 wiki!
+Here you can find information on all aspects of our project.
 
-[Facebook](https://www.facebook.com/groups/1002336143124032/)
-
-[Trello](https://trello.com/306project1)
-
-[Google Docs](https://docs.google.com/document/d/1_LH6ZUf-FZh9xQOnsdHkiLf7V4lB_gv3Syf1Qwv78tc/edit)
-
-NOTE - we have moved most of our communications to Wiki Issues.
-
-All important information/documentation from the above sites has been added to the Wiki.
-  
- 
+* [[Home]]
+* [[Setup]]
+* [[Admin]]
+   * [[Group Details|Admin#wiki-Group-Details]]
+   * [[Meeting Times|Admin#wiki-Meeting-Times]]
+   * [[Meeting Minutes|Admin#wiki-Meeting-Minutes]]
+   * [[Hours Log]]
+   * [[Communication]]
+* [[Project Plan]]
+   * [[Executive Summary]]
+   * [[Requirements]]
+   * [[Work Breakdown Structure]]
+   * [[Roles and Responsibilities]]
+   * [[Schedule]]
+   * [[Gantt Chart]]
+   * [[Risk Analysis]]
+   * [[Assumptions]]
+* [[Testing]]
+   * [[Acceptance Tests]]
+   * [[How to run and create unit tests]]
+* [[Presentations]]
+* [[Documentation]]
+* [[Generator]]
