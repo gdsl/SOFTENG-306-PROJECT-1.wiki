@@ -116,7 +116,12 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 11/08/15 | Look into obstacle detection and update GUI | 4 |
 | 17/07/15 | XML and generator design and search for library and API | 3 |
 | 18/07/15 | Complete generator using TinyXML | 4 |
-
+| 20/07/15 | Design GUI ideas | 1 |
+| 21/07/15 | Learn Qt and start new GUI design | 3 |
+| 22/07/15 | GardenWorker class design structure | 0.5 |
+| 22/07/15 | Refine GUI design | 2 |
+| 22/07/15 | Start implementing GardenWorker class | 2.5 |
+| 22/07/15 | Fix subscriber/publisher issues with GardenWorker. Update status in GUI for GardenWorker | 6 |
 
 ### Nikhil Prasad
 
