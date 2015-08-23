@@ -66,6 +66,13 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 10/08/15 | Group meeting | 1 |
 | 11/08/15 | Robot Code (fix listener and rotation)| 2 |
 | 12/08/15 | Fix accuration problem for movement and add visualsation for animal| 1 |
+| 17/08/15 | Refactoring and optimise code. Improve movement and laser | 2 |
+| 18/08/15 | Add bin logic to picker robot and fix some laser detection problem| 2 |
+| 19/08/15 | fix movement bug with nikhil coding avoidnace | 2.5 |
+| 20/08/15 | trying to workout more obstacle avoidance include prependencular direction movement| 2.5 |
+| 21/08/15 | help nikhil fix movement and discuss about how to split work. Fix weed message bug. Fix carrier angle initialisation bug. Fix beacon bug. Fix picker state bug | 6.5 |
+| 22/08/15 | Documentation for avoidance. pick range and avoidance. Fix Problems in picker states and laser|4 |
+| 23/08/15 | fix avoidance, add in detecting carrier queue, add avoidance|2 |
 
 ### John Law
 
