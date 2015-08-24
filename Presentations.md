@@ -7,7 +7,7 @@
 ## Week 5 Presentation   
 - [PPTX](https://github.com/gdsl/SOFTENG-306-PROJECT-1/raw/documentation/306PresentationThree.pptx)
 
-## Week 5 Presentation   
+## Week 6 Presentation   
 - [PPTX](https://github.com/gdsl/SOFTENG-306-PROJECT-1/raw/documentation/306PresentationThree.pptx)
 
 
