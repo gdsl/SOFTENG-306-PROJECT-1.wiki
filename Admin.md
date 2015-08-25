@@ -13,7 +13,7 @@ UPI: ewhi352
 UoA ID: 8369101  
 Role: _Wiki Manager_ - Manages quality, formatting and uploading of GitHub wiki documents  
   
-**Yeu-Shin (Gyver) Fu**  
+**Yeu-Shin (Guyver) Fu**  
 Github ID: [gdsl](http://github.com/gdsl)   
 UPI: yfu959  
 UoA ID: 2907626   
@@ -166,7 +166,7 @@ Regular scheduled meeting times outlined below, additional meetings organised as
 | Member      | Task                                                                               |
 |-------------|------------------------------------------------------------------------------------|
 | Wesley, Elliot, Paul, Lennon | Display robot status in GUI |
-| Gyver, Nikhil | Refine robot movement + interaction between picker and carrier |
+| Guyver, Nikhil | Refine robot movement + interaction between picker and carrier |
 | Chang Kon | Obtain info from robot laser sensors |
 | John | Testing framework |
 | All | Unit testing |
@@ -192,7 +192,7 @@ Regular scheduled meeting times outlined below, additional meetings organised as
 | Wesley | Create GUI to show system status |
 | John | Implement dog robot |
 | Paul, Elliot | Log system status to show robot behaviour |
-| Gyver, Nikhil | Implement picker/carrier behaviour |
+| Guyver, Nikhil | Implement picker/carrier behaviour |
 | Elliot | Finalise Project Plan |
 | All | Research how to use google test framework |
 
@@ -238,7 +238,7 @@ Regular scheduled meeting times outlined below, additional meetings organised as
 | Member      | Task                                                                               |
 |-------------|------------------------------------------------------------------------------------|
 | All | Start coding! (preferably peer programming to make sure our fundamentals are solid) |
-| Gyver/Nikhil/John/Chang Kon | Implement robot nodes class hierarchy and basic alpha behaviour |
+| Guyver/Nikhil/John/Chang Kon | Implement robot nodes class hierarchy and basic alpha behaviour |
 | Elliot/Wesley/Lennon/Paul | Simulate basic bitmap environment | 
 
 ---
