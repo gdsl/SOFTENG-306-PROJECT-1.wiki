@@ -16,6 +16,11 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 19/08/15 | Added generation of launch file | 3 |
 | 20/08/15 | Integrated tall weed generation and create weed beacon class | 2 |
 | 21/08/15 | Launch file generator includes parameters for robots and beacons, GUI registers key presses | 2 |
+| 22/08/15 | Working on tractor and integrating other dynamic objects into GUI | 6 |
+| 23/08/15 | Making tractor controllable through GUI using arrow keys | 6 |
+| 24/08/15 | General fixes and refactoring of GUI and generator | 3 |
+| 25/08/15 | Adding blind person to follow the nearest dog | 6 |
+
 ### Elliot Whiley
 
 | Date     | Task                            | Time Spent (hrs) |
