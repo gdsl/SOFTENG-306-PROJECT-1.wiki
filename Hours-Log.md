@@ -178,11 +178,19 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 04/08/15 | Group meeting (Presentation brief) | 1 |
 | 04/08/15 | Group meeting | 1 |
 | 06/08/15 | Group meeting | 1 |
-| 10/08/15 | Group meeting | 1 |
+| 10/08/15 | Group meeting. Presentation Slides | 1.5 |
 | 11/08/15 | Show Status of Carrier Robot on GUI | 4 |
 | 17/08/15 | Presentation Slides & Preparation | 0.5 |
 | 19/08/15 | GUI Robot Panels and World Robot Colours | 5 |
+| 20/08/15 | Randomly generated weeds & GUI changes | 3.5 |
+| 21/08/15 | Spawn logic for Workers, Dogs and Tall Weeds | 3.5 |
+| 22/08/15 | Creating User Manual | 4 |
+| 23/08/15 | Research and basic implementation of Blind Person. Completing User Manual | 4 |
+| 24/08/15 | Perimeter trees modelled and added. Spawn logic & colours for components refined. Arguments passed in generator class for Dogs. Presentation Slides | 3.5 |
+| 25/08/15 | Tall weed spawn refined. Bin models to robots added. Writing Documentation | 1.5 |
+| 26/08/15 | Writing & Refining Documentation | 4.5 |
 
+ 
 
 ### Lennon Chen
 
