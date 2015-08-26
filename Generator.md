@@ -7,7 +7,7 @@ The initial plan for the generator was to create an XML file from the GUI which 
 ### XML approach generator diagram
 ![](https://github.com/gdsl/SOFTENG-306-PROJECT-1/raw/documentation/images/oldGenerator.png?raw=true)  
 
-The goal being that the ROS simulation and generator follow a modular design. The generator is supposed to be like an extensible plugin for the ROS simulation. The world map generation follows a two step procedure. It first generates an XML from the config on GUI. The XML is then used as input to generate the world and bitmap. We decided on the two step procedure because the XML document represents a saved configuration file. The XML document can be quickly edited and used to generate a different world file which is helpful if you want to edit the world file but don't have access to linux. During the design phase of the XML generator, two options were considered. A loosely coupled generator and world file or tightly coupled generator. The XML library used to parse and generate XML is TinyXML.  
+The goal being that the ROS simulation and generator follow a modular design. The generator is supposed to be like an extensible plugin for the ROS simulation. The world map generation follows a two step procedure. It first generates an XML from the config on GUI. The XML is then used as input to generate the world and bitmap. We decided on the two step procedure because the XML document represents a saved configuration file. The XML document can be quickly edited and used to generate a different world file which is helpful if you want to edit the world file but don't have access to linux. During the design phase of the XML generator, two options were considered. A loosely coupled generator and world file or tightly coupled generator. The XML library used to parse and generate XML is CMarkup.  
 
 ### Design option 1  
 Loosely coupled generator. The XML would contain most of the information that is to be inside the world file. A template XML is shown below:  
@@ -72,6 +72,5 @@ The XML approach was implemented but discontinued because the main benefit (edit
 
 ![](https://github.com/gdsl/SOFTENG-306-PROJECT-1/raw/documentation/images/Generator.png?raw=true)
 
-# How it works  
 # References  
-* [TinyXML](https://github.com/leethomason/tinyxml2)
+* [CMarkup](http://www.firstobject.com/dn_markup.htm)
