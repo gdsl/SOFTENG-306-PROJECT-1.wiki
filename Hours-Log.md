@@ -38,6 +38,11 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 11/08/15 | Working on showing alphaPerson status in GUI | 4 |
 | 12/08/15 | Working on showing alphaPerson status in GUI | 3 |
 | 18/08/15 | Configurable world file research | 1 |
+| 22/08/15 | Added Cat robot with behaviour | 5 |
+| 23/08/15 | Ability to add multiple cats into the world - correct spawn locations | 3 |
+| 24/08/15 | Formatting/cleaning class files | 4 |
+| 25/08/15 | Added min/max values to GUI spinners | 2 |
+| 26/08/15 | Improving aesthetics of world file | 4 |
 
 
 
