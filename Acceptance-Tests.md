@@ -6,8 +6,8 @@
 | Picker robot turns a corner | John | Pass |
 | Carrier robot moves to Picker | Chang Kon| Pass |
 | Carrier robot moves back to collection point | Lennon| Pass |
-| Drag tall weed in robot's path and check they stop and ask for help  | Paul | not done |
-| Robot stops when moving obstacle passes in front | Elliot | not done |
+| Drag tall weed in robot's path and check they stop and ask for help  | Paul | Pass |
+| Robot stops when moving obstacle passes in front | Elliot | Pass |
 | Add 7 pickers check they go to a row each and don't hit each other | Nikhil| not done |
 | Add 7 carriers and a few pickers, check carriers move in a queue correctly | Guyver| not done |
   
