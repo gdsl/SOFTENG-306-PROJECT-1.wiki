@@ -134,6 +134,9 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 22/07/15 | Refine GUI design | 2 |
 | 22/07/15 | Start implementing GardenWorker class | 2.5 |
 | 22/07/15 | Fix subscriber/publisher issues with GardenWorker. Update status in GUI for GardenWorker | 6 |
+| 23/07/15 | TallWeed respond when GardenWorker comes near it | 3 |
+| 24/07/15 | Redo GardenWorker class structure based on team meeting | 3 |
+| 25/07/15 | GardenWorker movement. Documentation | 4 |
 
 ### Nikhil Prasad
 
