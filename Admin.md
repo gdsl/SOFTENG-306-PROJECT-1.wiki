@@ -70,6 +70,37 @@ Regular scheduled meeting times outlined below, additional meetings organised as
 <a name='Meeting-Minutes'/>
 ## Meeting Minutes
 
+### Monday 24 August, 2015
+
+**Members**
+
+- Absent
+  - None
+
+**Discussion**
+
+- Pass spawn position info to all robots
+- Prepare for final demo
+
+**Assigned Tasks**
+
+| Member      | Task                                                                               |
+|-------------|------------------------------------------------------------------------------------|
+| Everyone | Testing |
+| Everyone | Documentation for design features you have worked on |
+| Elliot | Formatting |
+| Chang Kon | Remove weeds after picked |
+| Nikhil/Chang Kon | Picker/carrier detect weeds in front blocking their path - send message to worker to pick the weed |
+| Lennon | Implement neighbour robot - moves into row every ~minute to inspect the robot |
+| Elliot | Spinner limits |
+| Wesley | World file generator |
+| John | Worker robot |
+| Paul | Tidy up weeds |
+| Paul | Write user manual |
+
+
+---
+
 ### Thursday 20 August, 2015
 
 **Members**
