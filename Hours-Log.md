@@ -101,6 +101,16 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 09/08/15 | Implementing animal behaviour | 2 |
 | 10/08/15 | Worked on making unit test with int main() in it writing test wiki page | 2 |
 | 11/08/15 | Implement animal/person behaviour with new movements | 6 |
+| 13/08/15 | Fixing minor bugs, getting unit test to work | 3 |
+| 17/08/15 | Added basic Beacon class structure and model in the world file | 4 | 
+| 20/08/15 | rework AlphaPerson behaviour to trimming tree around orchard | 4 |
+| 21/08/15 | Started working on carrier states | 2 |
+| 22/08/15 | Work on carrier states and behaviour | 6 |
+| 23/08/15 | Refactor AlphaPerson code, improve AlphaPerson behaviour and position | 3 |
+| 24/08/15 | reworked AlphaDog behaviour | 4 |
+| 25/08/15 | Fixing minor bugs, adding more test for AlphaDog | 4 |
+| 26/08/15 | unit test for Beacon, working out how to test Publisher/Subscriber | 4 |
+| 27/08/15 | final UML diagram, cleaning up code, documentation | 3 |
 
 
 ### Chang kon Han
