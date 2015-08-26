@@ -239,3 +239,12 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 10/08/15 | Working on obstacle detection | 5 |
 | 11/08/15 | Working on obstacle detection | 6 |
 | 12/08/15 | Working on gtest | 2 |
+| 18/08/15 | Refactoring code | 2 |
+| 19/08/15 | Working on Cat class | 2 |
+| 22/08/15 | Refactoring code | 2 |
+| 23/08/15 | Working on the neighbour class | 2 |
+| 24/08/15 | Working on neighbour and generator | 4 |
+| 25/08/15 | Working on behaviour and detection of neighbour | 5 |
+| 26/08/15 | Tidy-up job integration and unit test  | 7 |
+
+
