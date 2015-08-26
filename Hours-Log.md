@@ -83,7 +83,7 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 25/08/15 | fix stuck robot after horizontal movement and weed placed in front|3 |
 | 25/08/15 | work on z movement|3 |
 | 25/08/15 | fix up neighbour so it will actually go back 2nd time, more avoidance issues fixed initialisation problem by add move, also acceptance test for 5 picker 3 carrier (almost there start crash near end)|4|
-| 26/08/15 | fix status for neighbour, testing obstacle detection, consult tutor about lser fluctuation problem|2.5 |
+| 26/08/15 | fix status for neighbour, testing obstacle detection, consult tutor about laser fluctuation problem|2.5 |
 | 26/08/15 | documentation, add avoidance for all class add avoidance carrier (reverse) add in finish status for picker, acceptance testing|6|
 
 ### John Law
