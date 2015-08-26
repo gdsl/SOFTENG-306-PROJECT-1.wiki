@@ -18,6 +18,6 @@
 * [[Testing]]
    * [[Acceptance Tests]]
    * [[How to run and create unit tests]]
+* [[Generator]]
 * [[Presentations]]
 * [[Documentation]]
-* [[Generator]]
