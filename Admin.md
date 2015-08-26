@@ -81,6 +81,8 @@ Regular scheduled meeting times outlined below, additional meetings organised as
 
 - Pass spawn position info to all robots
 - Prepare for final demo
+- More tests!
+- Documentation
 
 **Assigned Tasks**
 
