@@ -1,3 +1,3 @@
 This is where all aspects of our project will be documented for reference.
 
-For now: https://docs.google.com/document/d/1KVy-uxZXQAD3kIoe5BIiCT9RFWuqImszx1fwp26765A/edit
+https://github.com/gdsl/SOFTENG-306-PROJECT-1/blob/documentation/Documentation.pdf
