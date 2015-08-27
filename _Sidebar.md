@@ -21,4 +21,5 @@
 * [[Presentations]]
 * [[Design Documentation]]
   * [[Generator]]
+  * [[Ticket History]]
 * [[User Manual]]
