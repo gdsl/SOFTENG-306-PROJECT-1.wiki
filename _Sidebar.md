@@ -20,5 +20,5 @@
    * [[How to run and create unit tests]]
 * [[Generator]]
 * [[Presentations]]
-* [[Documentation]]
+* [[Design Documentation]]
 * [[User Manual]]
