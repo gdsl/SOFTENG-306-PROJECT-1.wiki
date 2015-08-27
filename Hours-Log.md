@@ -221,7 +221,7 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 24/08/15 | Perimeter trees modelled and added. Spawn logic & colours for components refined. Arguments passed in generator class for Dogs. Presentation Slides | 2.5 |
 | 25/08/15 | Tall weed spawn refined. Bin models to robots added. Writing Documentation | 3.5 |
 | 26/08/15 | Writing & Refining Documentation. Presentation Slides. | 7.5 |
-| 27/08/15 | Writing & Refining Documentation. Presentation Slides. | 3.5 |
+| 27/08/15 | Writing & Refining Documentation. Presentation Slides. | 4.5 |
 
  
 
