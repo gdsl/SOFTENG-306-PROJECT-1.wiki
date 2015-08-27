@@ -43,6 +43,7 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 24/08/15 | Formatting/cleaning class files | 4 |
 | 25/08/15 | Added min/max values to GUI spinners | 2 |
 | 26/08/15 | Improving aesthetics of world file | 4 |
+| 27/08/15 | Fix position of head on cat and dog | 1 |
 
 
 
@@ -253,4 +254,3 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 24/08/15 | Working on neighbour and generator | 4 |
 | 25/08/15 | Working on behaviour and detection of neighbour | 5 |
 | 26/08/15 | Tidy-up job integration and unit test  | 7 |
-
