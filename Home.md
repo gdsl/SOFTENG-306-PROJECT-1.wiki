@@ -5,5 +5,5 @@ First time here? Read our [[Setup]] guide.
   
 Important Information
 
-[User Manual](https://github.com/gdsl/SOFTENG-306-PROJECT-1/blob/documentation/UserManual.pdf)
-[Documentation](https://github.com/gdsl/SOFTENG-306-PROJECT-1/blob/documentation/Documentation.pdf)
+- [User Manual](https://github.com/gdsl/SOFTENG-306-PROJECT-1/blob/documentation/UserManual.pdf)  
+- [Documentation](https://github.com/gdsl/SOFTENG-306-PROJECT-1/blob/documentation/Documentation.pdf)
