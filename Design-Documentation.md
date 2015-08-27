@@ -1,3 +1,3 @@
-This is where all aspects of our project will be documented for reference.
+This is where all important design decisions for our project are documented for reference.
 
 https://github.com/gdsl/SOFTENG-306-PROJECT-1/blob/documentation/Documentation.pdf
