@@ -8,15 +8,15 @@
 | Carrier robot moves back to collection point | Lennon| Pass |
 | Drag tall weed in robot's path and check they stop and ask for help  | Paul | Pass |
 | Robot stops when moving obstacle passes in front | Elliot | Pass |
-| Add 7 pickers check they go to a row each and don't hit each other | Nikhil| not done |
-| Add 7 carriers and a few pickers, check carriers move in a queue correctly | Guyver| not done |
+| Add 7 pickers check they go to a row each and don't hit each other | Nikhil| Pass |
+| Add 7 carriers and a few pickers, check carriers move in a queue correctly | Guyver| Pass |
   
 ### Animal Movement
 
 | Test Case | Tester       | Pass/Fail |
 |-------------|---------------|-----------------:|
 | Dog moves in a square continuously | Guyver| Pass |
-| Add tall weed in front of dog, it should stop and move the other way | Wesley | Not done |
+| Add tall weed in front of dog, it should stop and move the other way | Wesley | Pass |
 | Add 3 dogs, they should spawn randomly in clear spots | John | Pass |
 | Cat sleeps and wakes up continuously | Nikhil | Pass |
 | Add 3 cats, they should spawn near top of orchard near different trees | Chang Kon | Pass |
@@ -30,7 +30,7 @@
 | Picker sends message if it is blocked by weed | Chang Kon | Pass |
 | All entities send their status to the GUI | Lennon | Pass |
 | Dog sends its possible to the blind person | Elliot | Pass |
-| Picker sends weed position to gardener | Paul | Not done |
+| Picker sends weed position to gardener | Paul | Pass |
   
 ### Stage World  
 
