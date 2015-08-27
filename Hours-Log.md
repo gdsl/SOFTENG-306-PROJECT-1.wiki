@@ -188,7 +188,14 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 21/08/15 | Picker State overhaul | 2.5 |
 | 22/08/15 | Picker Navigation refinement | 1 |
 | 22/08/15 | Split Picker work loads | 3 |
-
+| 23/08/15 | Code documentation | 1 |
+| 23/08/15 | System documentation | 1 |
+| 24/08/15 | Orchard world changes to fruit vines, cat and dog models | 1 |
+| 24/08/15 | Creating unit tests and implementation of EntityMock | 1.5 |
+| 25/08/15 | Creating unit tests for classes | 1.5 |
+| 25/08/15 | System documentation | 1 |
+| 26/08/15 | Creating unit tests for classes | 1.5 |
+| 26/08/15 | System documentation | 2 |
 
 ### Paul Joo
 
@@ -246,5 +253,4 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 24/08/15 | Working on neighbour and generator | 4 |
 | 25/08/15 | Working on behaviour and detection of neighbour | 5 |
 | 26/08/15 | Tidy-up job integration and unit test  | 7 |
-
 
