@@ -79,18 +79,18 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 12/08/15 | Fix accuration problem for movement and add visualsation for animal| 1 |
 | 17/08/15 | Refactoring and optimise code. Improve movement and laser | 2 |
 | 18/08/15 | Add bin logic to picker robot and fix some laser detection problem| 2 |
-| 19/08/15 | fix movement bug with nikhil coding avoidnace | 2.5 |
-| 20/08/15 | trying to workout more obstacle avoidance include prependencular direction movement| 2.5 |
-| 21/08/15 | help nikhil fix movement and discuss about how to split work. Fix weed message bug. Fix carrier angle initialisation bug. Fix beacon bug. Fix picker state bug | 6.5 |
+| 19/08/15 | Fix movement bug with nikhil coding avoidnace | 2.5 |
+| 20/08/15 | Trying to workout more obstacle avoidance include prependencular direction movement| 2.5 |
+| 21/08/15 | Help nikhil fix movement and discuss about how to split work. Fix weed message bug. Fix carrier angle initialisation bug. Fix beacon bug. Fix picker state bug | 6.5 |
 | 22/08/15 | Documentation for avoidance. pick range and avoidance. Fix Problems in picker states and laser|4 |
-| 23/08/15 | fix avoidance, add in detecting carrier queue, add avoidance|2 |
-| 24/08/15 | change states for picker robot|1 |
-| 24/08/15 | avoidance, fix carrier message status, solve merge conflicts|4 |
-| 25/08/15 | fix stuck robot after horizontal movement and weed placed in front|3 |
-| 25/08/15 | work on z movement|3 |
-| 25/08/15 | fix up neighbour so it will actually go back 2nd time, more avoidance issues fixed initialisation problem by add move, also acceptance test for 5 picker 3 carrier (almost there start crash near end)|4|
-| 26/08/15 | fix status for neighbour, testing obstacle detection, consult tutor about laser fluctuation problem|2.5 |
-| 26/08/15 | documentation, add avoidance for all class add avoidance carrier (reverse) add in finish status for picker, acceptance testing|6|
+| 23/08/15 | Fix avoidance, add in detecting carrier queue, add avoidance|2 |
+| 24/08/15 | Change states for picker robot|1 |
+| 24/08/15 | Avoidance, fix carrier message status, solve merge conflicts|4 |
+| 25/08/15 | Fix stuck robot after horizontal movement and weed placed in front|3 |
+| 25/08/15 | Work on z movement|3 |
+| 25/08/15 | Fix up neighbour so it will actually go back 2nd time, more avoidance issues fixed initialisation problem by add move, also acceptance test for 5 picker 3 carrier (almost there start crash near end)|4|
+| 26/08/15 | Fix status for neighbour, testing obstacle detection, consult tutor about laser fluctuation problem|2.5 |
+| 26/08/15 | Documentation, add avoidance for all class add avoidance carrier (reverse) add in finish status for picker, acceptance testing|6|
 
 ### John Law
 
@@ -109,14 +109,14 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 11/08/15 | Implement animal/person behaviour with new movements | 6 |
 | 13/08/15 | Fixing minor bugs, getting unit test to work | 3 |
 | 17/08/15 | Added basic Beacon class structure and model in the world file | 4 | 
-| 20/08/15 | rework AlphaPerson behaviour to trimming tree around orchard | 4 |
+| 20/08/15 | Re-work AlphaPerson behaviour to trimming tree around orchard | 4 |
 | 21/08/15 | Started working on carrier states | 2 |
 | 22/08/15 | Work on carrier states and behaviour | 6 |
 | 23/08/15 | Refactor AlphaPerson code, improve AlphaPerson behaviour and position | 3 |
-| 24/08/15 | reworked AlphaDog behaviour | 4 |
+| 24/08/15 | Reworked AlphaDog behaviour | 4 |
 | 25/08/15 | Fixing minor bugs, adding more test for AlphaDog | 4 |
-| 26/08/15 | unit test for Beacon, working out how to test Publisher/Subscriber | 4 |
-| 27/08/15 | final UML diagram, cleaning up code, documentation | 3 |
+| 26/08/15 | Unit test for Beacon, working out how to test Publisher/Subscriber | 4 |
+| 27/08/15 | Final UML diagram, cleaning up code, documentation | 3 |
 
 
 ### Chang kon Han
