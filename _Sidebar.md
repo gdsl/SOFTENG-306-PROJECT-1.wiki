@@ -16,7 +16,7 @@
    * [[Risk Analysis]]
    * [[Assumptions]]
 * [[Testing]]
-   * [[How to run and create unit tests]]
+   * [[Unit tests]]
    * [[Acceptance Tests]]
 * [[Generator]]
 * [[Presentations]]
