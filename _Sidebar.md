@@ -18,7 +18,7 @@
 * [[Testing]]
    * [[Unit Tests]]
    * [[Acceptance Tests]]
-* [[Generator]]
 * [[Presentations]]
 * [[Design Documentation]]
+  * [[Generator]]
 * [[User Manual]]
