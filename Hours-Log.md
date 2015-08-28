@@ -153,6 +153,8 @@ This page contains a record of tasks and the time spent by each member of the gr
 | 23/07/15 | TallWeed respond when GardenWorker comes near it | 3 |
 | 24/07/15 | Redo GardenWorker class structure based on team meeting | 3 |
 | 25/07/15 | GardenWorker movement. Documentation | 4 |
+| 26/07/15 | Complete gardenworker. Weed moves when gardenworker arrives | 3 |
+| 27/07/15 | Gardenworker testing. Edit tests for testNeighbour | 1 |
 
 ### Nikhil Prasad
 
