@@ -9,3 +9,9 @@ Front page could be more informative; instead of some links not explained and a 
 Why are only six of your people signed up to github? Are the other contributing nothing? How can I tell that they are doing anything?  The two people that do not seem to be signed up are: Lennon, Wesley?? [Updating to correct this after some emails from team members: I see that all area signed up and I was looking at the Watchers of the repository; I guess not everyone is watching it; which is fine.]
 
 Not everyone seems to be contributing at the same level.
+
+Final:
+Very good work.
+Very nice demo.
+Wiki. 42 issues. Good hours log.
+Report. Nice report on wiki. 
